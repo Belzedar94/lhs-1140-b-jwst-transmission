@@ -1,0 +1,29 @@
+{
+  "title": "Carbon-band limits from nine JWST transmission visits of LHS 1140 b",
+  "upload_type": "dataset",
+  "publication_date": "2026-12-10",
+  "version": "1.0.0",
+  "license": "MIT",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Jimenez Alba, David",
+      "affiliation": "Independent Researcher, Spain"
+    }
+  ],
+  "description": "<p>The combined nine-visit broadband stack gives conditional one-sided 95% upper limits of 59.6 and 24.7 ppm on the 3.3 µm methane and 4.3 µm carbon-dioxide band shapes. Four visits directly inform both peaks.</p><p>Priority is scoped to the combined nine-visit broadband transmission stack incorporating all three GO 7073 G395M visits.</p><p>Includes the spectra, covariance, injection and blank calibrations, offline verification code, research note and referee figure.</p>",
+  "keywords": [
+    "LHS 1140 b",
+    "JWST",
+    "transmission spectroscopy",
+    "correlated noise",
+    "upper limits"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Belzedar94/lhs-1140-b-jwst-transmission/tree/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

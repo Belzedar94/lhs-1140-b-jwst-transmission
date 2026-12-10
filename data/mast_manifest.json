@@ -1,0 +1,344 @@
+{
+  "as_of": "2026-12-10",
+  "astrometry": {
+    "gaia_adql": "SELECT source_id,ref_epoch,ra,dec,parallax,pmra,pmdec,radial_velocity,phot_g_mean_mag, COORD1(EPOCH_PROP_POS(ra,dec,parallax,pmra,pmdec,radial_velocity,ref_epoch,2000.0)) AS ra_j2000, COORD2(EPOCH_PROP_POS(ra,dec,parallax,pmra,pmdec,radial_velocity,ref_epoch,2000.0)) AS dec_j2000 FROM gaiadr4.gaia_source WHERE source_id = 2371032916186181760",
+    "gaia_dr4": {
+      "dec": "-15.274439904341971",
+      "dec_j2000": "-15.27154024911143",
+      "parallax": "66.88572710364329",
+      "phot_g_mean_mag": "12.67794",
+      "pmdec": "-596.5095830452825",
+      "pmra": "318.1094113258275",
+      "ra": "11.24881526469161",
+      "ra_j2000": "11.247212323608446",
+      "radial_velocity": "-14.354529",
+      "ref_epoch": "2017.5",
+      "source_id": "2371032916186181760"
+    },
+    "gaia_tap_url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2Cref_epoch%2Cra%2Cdec%2Cparallax%2Cpmra%2Cpmdec%2Cradial_velocity%2Cphot_g_mean_mag%2C+COORD1%28EPOCH_PROP_POS%28ra%2Cdec%2Cparallax%2Cpmra%2Cpmdec%2Cradial_velocity%2Cref_epoch%2C2000.0%29%29+AS+ra_j2000%2C+COORD2%28EPOCH_PROP_POS%28ra%2Cdec%2Cparallax%2Cpmra%2Cpmdec%2Cradial_velocity%2Cref_epoch%2C2000.0%29%29+AS+dec_j2000+FROM+gaiadr4.gaia_source+WHERE+source_id+%3D+2371032916186181760",
+    "nasa_host_crossmatch": {
+      "dec": "-15.2741085",
+      "gaia_dr3_id": "Gaia DR3 2371032916186181760",
+      "hostname": "LHS 1140",
+      "pl_name": "LHS 1140 b",
+      "ra": "11.2486320",
+      "tic_id": "TIC 92226327"
+    },
+    "nasa_query": "select pl_name,hostname,gaia_dr3_id,tic_id,ra,dec from pscomppars where pl_name='LHS 1140 b'",
+    "nasa_tap_url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?format=csv&query=select+pl_name%2Chostname%2Cgaia_dr3_id%2Ctic_id%2Cra%2Cdec+from+pscomppars+where+pl_name%3D%27LHS+1140+b%27",
+    "position": {
+      "dec_deg": -15.27154024911143,
+      "frame": "ICRS",
+      "position_epoch": "J2000.0",
+      "ra_deg": 11.247212323608446,
+      "source": "Gaia DR4, six-dimensional EPOCH_PROP_POS from 2017.5 to 2000.0",
+      "url": "https://gea.esac.esa.int/archive/"
+    }
+  },
+  "calibration": {
+    "minimum_empirical_p": 1.5258556235409006e-05,
+    "paired_reference_tests": 2,
+    "sweep_max_z_quantiles": {
+      "0.5": 2.428813255877556,
+      "0.95": 3.1684993664126475,
+      "0.99": 3.5687377121559485,
+      "0.999": 4.08539149678698
+    },
+    "templates": 308,
+    "training": 2048,
+    "trials": 65536
+  },
+  "inputs": [
+    {
+      "association": "jw02334-o001_t001_nirspec_f290lp-g395h-s1600a1-sub2048",
+      "bytes": 624352320,
+      "catalog_bytes": 624352320,
+      "catalog_md5": "md5:e338a8f7d88b2ac5e61f120758952dde",
+      "crds": "jwst_1584.pmap",
+      "delivery_validation": null,
+      "groups": {
+        "NRS1": {
+          "input_pixels": 1272,
+          "max_barycentric_minus_utc_s": 328.0205503106117,
+          "max_clock_delta_sec": 0.8107781410217285,
+          "native_pixels": 1240,
+          "nint": 1342,
+          "restarted_ids": 0
+        },
+        "NRS2": {
+          "input_pixels": 2048,
+          "max_barycentric_minus_utc_s": 328.02059054374695,
+          "max_clock_delta_sec": 0.0,
+          "native_pixels": 2039,
+          "nint": 1342,
+          "restarted_ids": 0
+        }
+      },
+      "mast_md5": "e338a8f7d88b2ac5e61f120758952dde",
+      "mast_uri": "mast:JWST/product/jw02334-o001_t001_nirspec_f290lp-g395h-s1600a1-sub2048_x1dints.fits",
+      "native_packet_bytes": 27966330,
+      "native_sha256": "f028d87739052b64d7625aa739079377a32e8a471205082dddbff0d5daf05341",
+      "original_sha256": "01ed06ac05decc5d64dbd316ad8d246d0b1961074cc7059ae6944b5bb53d5eb9",
+      "pipeline": "3.0.0"
+    },
+    {
+      "association": "jw02334-o002_t001_nirspec_f170lp-g235h-s1600a1-sub2048",
+      "bytes": 1139607360,
+      "catalog_bytes": 1139607360,
+      "catalog_md5": "md5:08920e5fd434ca37ca3ef08a3d89f6f6",
+      "crds": "jwst_1584.pmap",
+      "delivery_validation": null,
+      "groups": {
+        "NRS1": {
+          "input_pixels": 1367,
+          "max_barycentric_minus_utc_s": 144.42874789237976,
+          "max_clock_delta_sec": 3.0256927013397217,
+          "native_pixels": 1251,
+          "nint": 2382,
+          "restarted_ids": 0
+        },
+        "NRS2": {
+          "input_pixels": 2048,
+          "max_barycentric_minus_utc_s": 144.4284662604332,
+          "max_clock_delta_sec": 0.0,
+          "native_pixels": 2039,
+          "nint": 2382,
+          "restarted_ids": 0
+        }
+      },
+      "mast_md5": "08920e5fd434ca37ca3ef08a3d89f6f6",
+      "mast_uri": "mast:JWST/product/jw02334-o002_t001_nirspec_f170lp-g235h-s1600a1-sub2048_x1dints.fits",
+      "native_packet_bytes": 49697811,
+      "native_sha256": "8260f7dc8ef5cd7d59e69707129211df3d1ec29a5609c9029d4d13922127a49a",
+      "original_sha256": "798374bc8f7e451a824a72cbe952bb9fa7e5543b5cef0e58bdf5183363f376d6",
+      "pipeline": "3.0.0"
+    },
+    {
+      "association": "jw06543-o001_t001_niriss_clear-gr700xd-substrip256",
+      "bytes": 660291840,
+      "catalog_bytes": 660291840,
+      "catalog_md5": "md5:edb9b001df73cbcd963547e30fb0c6c9",
+      "crds": "jwst_1584.pmap",
+      "delivery_validation": null,
+      "groups": {
+        "SOSS1": {
+          "input_pixels": 2048,
+          "max_barycentric_minus_utc_s": 267.6313787698746,
+          "max_clock_delta_sec": 0.0,
+          "native_pixels": 1997,
+          "nint": 949,
+          "restarted_ids": 0
+        },
+        "SOSS2": {
+          "input_pixels": 1783,
+          "max_barycentric_minus_utc_s": 267.6313787698746,
+          "max_clock_delta_sec": 0.0,
+          "native_pixels": 745,
+          "nint": 949,
+          "restarted_ids": 0
+        }
+      },
+      "mast_md5": "edb9b001df73cbcd963547e30fb0c6c9",
+      "mast_uri": "mast:JWST/product/jw06543-o001_t001_niriss_clear-gr700xd-substrip256_x1dints.fits",
+      "native_packet_bytes": 16755252,
+      "native_sha256": "3745d6b5dfe636c3cf65e4cf20e16649d5519f3f506cd15b4c33df1cf8566b03",
+      "original_sha256": "59b3d7e262c7392abe2f3ccbe4f444c0dcbe3a1df1fb124a859fd5cb0111f701",
+      "pipeline": "3.0.0"
+    },
+    {
+      "association": "jw06543-o002_t002_niriss_clear-gr700xd-substrip256",
+      "bytes": 660291840,
+      "catalog_bytes": 660291840,
+      "catalog_md5": "md5:938a0a409ffd394f717dd74fd40c4348",
+      "crds": "jwst_1584.pmap",
+      "delivery_validation": null,
+      "groups": {
+        "SOSS1": {
+          "input_pixels": 2048,
+          "max_barycentric_minus_utc_s": 69.36019510030746,
+          "max_clock_delta_sec": 0.0,
+          "native_pixels": 1996,
+          "nint": 949,
+          "restarted_ids": 0
+        },
+        "SOSS2": {
+          "input_pixels": 1783,
+          "max_barycentric_minus_utc_s": 69.36019510030746,
+          "max_clock_delta_sec": 0.0,
+          "native_pixels": 746,
+          "nint": 949,
+          "restarted_ids": 0
+        }
+      },
+      "mast_md5": "938a0a409ffd394f717dd74fd40c4348",
+      "mast_uri": "mast:JWST/product/jw06543-o002_t002_niriss_clear-gr700xd-substrip256_x1dints.fits",
+      "native_packet_bytes": 16641261,
+      "native_sha256": "fb0beabd64251e081844dcbdfa21a8d4333a0756c07751ab5d5b888f4c91ec42",
+      "original_sha256": "01a1f4848f5b712ff1dbe7b3e323aa97d27c4041e72ba7f49432edd1b2e5f0b2",
+      "pipeline": "3.0.0"
+    },
+    {
+      "association": "jw07073-o021_t002_niriss_clear-gr700xd-substrip256",
+      "bytes": 380695680,
+      "catalog_bytes": 380695680,
+      "catalog_md5": "md5:71b3a902d9581a54e294808985b8b95c",
+      "crds": "jwst_1584.pmap",
+      "delivery_validation": null,
+      "groups": {
+        "SOSS1": {
+          "input_pixels": 2048,
+          "max_barycentric_minus_utc_s": 402.1943584084511,
+          "max_clock_delta_sec": 0.0,
+          "native_pixels": 1997,
+          "nint": 547,
+          "restarted_ids": 0
+        },
+        "SOSS2": {
+          "input_pixels": 1783,
+          "max_barycentric_minus_utc_s": 402.1943584084511,
+          "max_clock_delta_sec": 0.0,
+          "native_pixels": 745,
+          "nint": 547,
+          "restarted_ids": 0
+        }
+      },
+      "mast_md5": "71b3a902d9581a54e294808985b8b95c",
+      "mast_uri": "mast:JWST/product/jw07073-o021_t002_niriss_clear-gr700xd-substrip256_x1dints.fits",
+      "native_packet_bytes": 9556995,
+      "native_sha256": "6af6c47374bb81d2ea835f594e3ab87d2722ed1e5a8c5340416a599574d6f9f9",
+      "original_sha256": "4d4b5d0b12a3009ef82204688f796d8cc980ea413fdebb49d911adc36acfd8fb",
+      "pipeline": "3.0.0"
+    },
+    {
+      "association": "jw07073-o022_t002_niriss_clear-gr700xd-substrip256",
+      "bytes": 380695680,
+      "catalog_bytes": 380695680,
+      "catalog_md5": "md5:1068b90da13301fe830d9c231ea4e395",
+      "crds": "jwst_1584.pmap",
+      "delivery_validation": null,
+      "groups": {
+        "SOSS1": {
+          "input_pixels": 2048,
+          "max_clock_delta_sec": 0.0,
+          "native_pixels": 1997,
+          "nint": 547
+        },
+        "SOSS2": {
+          "input_pixels": 1783,
+          "max_clock_delta_sec": 0.0,
+          "native_pixels": 745,
+          "nint": 547
+        }
+      },
+      "mast_md5": "1068b90da13301fe830d9c231ea4e395",
+      "mast_uri": "mast:JWST/product/jw07073-o022_t002_niriss_clear-gr700xd-substrip256_x1dints.fits",
+      "native_packet_bytes": 9561234,
+      "native_sha256": "93303a9e08fda9e3ba54a08027c42e8520dbf1ea2326accff70b5253d19dec0e",
+      "original_sha256": "84a8eb95d809ae4c632cd3f13e192ad3d6d5007e088dcf6e4ee104245f0d75a3",
+      "pipeline": "3.0.0"
+    },
+    {
+      "association": "jw07073-o024_t002_nirspec_f290lp-g395m-s1600a1-sub2048",
+      "bytes": 455500800,
+      "catalog_bytes": 455500800,
+      "catalog_md5": "md5:2cf7a1f55defecbaf31da9f2a7715451",
+      "crds": "jwst_1584.pmap",
+      "delivery_validation": null,
+      "groups": {
+        "NRS1": {
+          "input_pixels": 1302,
+          "max_barycentric_minus_utc_s": 235.2849841117859,
+          "max_clock_delta_sec": 0.0,
+          "native_pixels": 1279,
+          "nint": 2496,
+          "restarted_ids": 0
+        }
+      },
+      "mast_md5": "2cf7a1f55defecbaf31da9f2a7715451",
+      "mast_uri": "mast:JWST/product/jw07073-o024_t002_nirspec_f290lp-g395m-s1600a1-sub2048_x1dints.fits",
+      "native_packet_bytes": 20133158,
+      "native_sha256": "632947ddac206ea3eddcb39380dcc2b46c06e89c722d2d367a28764de9c6356c",
+      "original_sha256": "921816342c131e7b083e94d7b47f8e46e735c93483404fa5f093d15702b46a1b",
+      "pipeline": "3.0.0"
+    },
+    {
+      "association": "jw07073-o025_t002_nirspec_f290lp-g395m-s1600a1-sub2048",
+      "bytes": 454803840,
+      "catalog_bytes": 454803840,
+      "catalog_md5": "md5:8c7d1e3bce8d02a2896cbf63544b81d3",
+      "crds": "jwst_1584.pmap",
+      "delivery_validation": null,
+      "groups": {
+        "NRS1": {
+          "input_pixels": 1300,
+          "max_clock_delta_sec": 0.0,
+          "native_pixels": 1277,
+          "nint": 2496
+        }
+      },
+      "mast_md5": "8c7d1e3bce8d02a2896cbf63544b81d3",
+      "mast_uri": "mast:JWST/product/jw07073-o025_t002_nirspec_f290lp-g395m-s1600a1-sub2048_x1dints.fits",
+      "native_packet_bytes": 20119970,
+      "native_sha256": "6a78bdc6317df8909558b53ed745ed55f8332f97ab6dfa03b8c5bbdf025e585e",
+      "original_sha256": "26196c6c3d0f0ce00c7ac05e5fc601c19afbe0a527a283d8123cb9946892263a",
+      "pipeline": "3.0.0"
+    },
+    {
+      "association": "jw07073-o026_t002_nirspec_f290lp-g395m-s1600a1-sub2048",
+      "bytes": 455152320,
+      "catalog_bytes": 455152320,
+      "catalog_md5": "md5:dcc701eded9f9e96822b4ba34244cbd1",
+      "crds": "jwst_1584.pmap",
+      "delivery_validation": null,
+      "groups": {
+        "NRS1": {
+          "input_pixels": 1301,
+          "max_clock_delta_sec": 0.0,
+          "native_pixels": 1278,
+          "nint": 2496
+        }
+      },
+      "mast_md5": "dcc701eded9f9e96822b4ba34244cbd1",
+      "mast_uri": "mast:JWST/product/jw07073-o026_t002_nirspec_f290lp-g395m-s1600a1-sub2048_x1dints.fits",
+      "native_packet_bytes": 20134281,
+      "native_sha256": "b72d0189bad30ee21a5cf0eafd2d6fcc8ae19bb83d8cf0c98e69e292314c35b5",
+      "original_sha256": "3fa156fe435eaba4f9a48a9790c41e4df12e2e8191d88fa27db7900748a0e518",
+      "pipeline": "3.0.0"
+    }
+  ],
+  "literature": {
+    "cited_records": [
+      {
+        "id": "http://arxiv.org/abs/2608.19120v2",
+        "published": "2026-08-19T17:16:59Z",
+        "title": "No Persistent Helium Absorption in LHS 1140 b: Four JWST/NIRISS SOSS Transits and Multiepoch Stellar He I Variability"
+      },
+      {
+        "id": "http://arxiv.org/abs/2406.15136v1",
+        "published": "2024-06-21T13:34:19Z",
+        "title": "Transmission Spectroscopy of the Habitable Zone Exoplanet LHS 1140 b with JWST/NIRISS"
+      },
+      {
+        "id": "http://arxiv.org/abs/2403.13265v2",
+        "published": "2024-03-20T03:02:16Z",
+        "title": "LHS 1140 b is a potentially habitable water world"
+      }
+    ],
+    "query": "(all:\"LHS 1140\" OR all:\"LHS-1140\") AND (all:JWST OR all:Webb OR all:NIRSpec OR all:NIRISS OR all:MIRI) AND submittedDate:[200001010000 TO 202612102359]",
+    "returned": 20
+  },
+  "slug": "lhs-1140-b-jwst-transmission",
+  "source_pointer": "summary.json / targets / LHS 1140 b",
+  "source_sha256": {
+    "JWST_R2_BIOSIGNATURE_REPORT.md": "d8f70d68ee708d3215fd12c8ab51c085941e3d3ff91564a5917714ecc36ce572",
+    "JWST_R2_DIAGNOSTICS.png": "4224b7f887ffc878dc6cf6da28c02284e406102e0e1ebfdb7db9f4139f8d087a",
+    "blank_maxima.npz": "7f2b5a09611ccf55044b662c05dbccba6fde8cc39d2b81d209e56896e8d67818",
+    "covariance.npz": "b39b45907e519150f3db442c671b06d22bb398baa604874ba1437796e9b34491",
+    "summary.json": "71fb8542840363b17c868f8af90524c155006c44c488a230c62f2777c2688f0e",
+    "transmission_spectra.csv": "2eec530b58b1b6c67436222f03e7c9be556b84ac91e9f58fcbed541c2bf5e9a4",
+    "triage_summary.csv": "55e76cb750a6a88ace16e2c49a994010e5baa6dfa7e9aab952fd2bbf2ba9149a",
+    "visit_qc.json": "6d1896a569d1d9b0ac8ca08bbafd8d63c9bcab3204e7aa2de894954634d065b6",
+    "white_light.csv": "fd3c9ed15c8fd4ffd830eda2eeb90c2727ab3172f70ba26aad29b555a0bd3ef9"
+  },
+  "target": "LHS 1140 b"
+}

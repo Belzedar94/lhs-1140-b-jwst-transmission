@@ -1,0 +1,3559 @@
+{
+  "bands": {
+    "C2H6.long": {
+      "amplitude_ppm": 27.005964704793193,
+      "common_peak_repeats": false,
+      "competing_templates": [
+        "H2O.long",
+        "CO2.long",
+        "CO.long",
+        "SO2.long",
+        "NH3.long",
+        "H2S.long",
+        "CH4.long",
+        "PH3.long",
+        "O3.long",
+        "DMS.long",
+        "CH3Cl.long",
+        "N2O.long",
+        "CS2.long",
+        "CH4.3.3",
+        "CO2.4.3"
+      ],
+      "conditional_information_fraction": 3.5095063679901035e-15,
+      "conditional_molecule_z": null,
+      "consistency_chi2": 3.369910663658499,
+      "consistency_dof": 3,
+      "consistency_p": 0.33803030715184185,
+      "error_ppm": 12.98426188732995,
+      "gates": {
+        "band_consistency": true,
+        "both_local_4sigma": false,
+        "leave_one_out": false,
+        "limb_and_baseline": false,
+        "negative_controls": true,
+        "physical_model": false,
+        "same_peak_two_visits": false,
+        "spectral_consistency": false,
+        "sweep_family_4sigma": false
+      },
+      "informative_visits": 4,
+      "loo_z": {
+        "jw02334-o001": 1.9838021424847834,
+        "jw07073-o024": 2.2698870570517045,
+        "jw07073-o025": 1.0977295265372078,
+        "jw07073-o026": 1.502713044277149
+      },
+      "mock_z": 1.0386765757342555,
+      "odd_even_z": -0.33738398543992915,
+      "one_sided_p": 0.015411141797763095,
+      "sweep_family_p": 0.858568442253994,
+      "target_family_p": 0.23003799380502618,
+      "upper95_ppm": 48.36317980721541,
+      "visit_amplitude_and_sigma_ppm": {
+        "jw02334-o001": [
+          8.51580072241296,
+          43.929303577858846
+        ],
+        "jw07073-o024": [
+          3.6941616352892725,
+          28.52711034734152
+        ],
+        "jw07073-o025": [
+          81.45254544895977,
+          34.389091381236845
+        ],
+        "jw07073-o026": [
+          24.66625045818891,
+          17.30600337831681
+        ]
+      },
+      "visit_z": {
+        "jw02334-o001": 0.19385239529963946,
+        "jw07073-o024": 0.12949652419434543,
+        "jw07073-o025": 2.3685576494586122,
+        "jw07073-o026": 1.4253002220659432
+      },
+      "visits_above_2": 1,
+      "z_H0": 1.3264631239502966,
+      "z_H1": 2.0798998771848267,
+      "z_alternate_baseline": 1.8820101053147977,
+      "z_uniform_ld": 2.296182880738378
+    },
+    "CH3Cl.long": {
+      "amplitude_ppm": 28.375982671843943,
+      "common_peak_repeats": false,
+      "competing_templates": [
+        "H2O.long",
+        "CO2.long",
+        "CO.long",
+        "SO2.long",
+        "NH3.long",
+        "H2S.long",
+        "CH4.long",
+        "C2H6.long",
+        "PH3.long",
+        "O3.long",
+        "DMS.long",
+        "N2O.long",
+        "CS2.long",
+        "CH4.3.3",
+        "CO2.4.3"
+      ],
+      "conditional_information_fraction": 0.0,
+      "conditional_molecule_z": null,
+      "consistency_chi2": 2.8728762742807388,
+      "consistency_dof": 3,
+      "consistency_p": 0.41164325974102545,
+      "error_ppm": 13.139893435620662,
+      "gates": {
+        "band_consistency": true,
+        "both_local_4sigma": false,
+        "leave_one_out": false,
+        "limb_and_baseline": false,
+        "negative_controls": true,
+        "physical_model": false,
+        "same_peak_two_visits": false,
+        "spectral_consistency": false,
+        "sweep_family_4sigma": false
+      },
+      "informative_visits": 4,
+      "loo_z": {
+        "jw02334-o001": 2.07511168725321,
+        "jw07073-o024": 2.360572054725406,
+        "jw07073-o025": 1.2415908600327275,
+        "jw07073-o026": 1.5269785521924109
+      },
+      "mock_z": 0.9444109268737407,
+      "odd_even_z": -0.24698519117723083,
+      "one_sided_p": 0.012512016113035384,
+      "sweep_family_p": 0.7889894258205289,
+      "target_family_p": 0.19144910508567678,
+      "upper95_ppm": 49.98918894899833,
+      "visit_amplitude_and_sigma_ppm": {
+        "jw02334-o001": [
+          12.27785219606371,
+          43.241387945411134
+        ],
+        "jw07073-o024": [
+          4.160562352536293,
+          28.345545820457392
+        ],
+        "jw07073-o025": [
+          75.79352268657159,
+          33.50551188794246
+        ],
+        "jw07073-o026": [
+          27.65412587996978,
+          17.90331584963431
+        ]
+      },
+      "visit_z": {
+        "jw02334-o001": 0.28393751402160217,
+        "jw07073-o024": 0.14678011067028227,
+        "jw07073-o025": 2.262121018776233,
+        "jw07073-o026": 1.5446371003131603
+      },
+      "visits_above_2": 1,
+      "z_H0": 1.4668307879280615,
+      "z_H1": 2.159529132475312,
+      "z_alternate_baseline": 2.0463028951239366,
+      "z_uniform_ld": 2.3147598403110052
+    },
+    "CH3Cl.short": {
+      "amplitude_ppm": -128.42687759172068,
+      "common_peak_repeats": false,
+      "competing_templates": [
+        "H2O.short",
+        "CO2.short",
+        "CO.short",
+        "SO2.short",
+        "NH3.short",
+        "H2S.short",
+        "CH4.short",
+        "PH3.short",
+        "O3.short",
+        "N2O.short",
+        "CS2.short"
+      ],
+      "conditional_information_fraction": 0.0,
+      "conditional_molecule_z": null,
+      "consistency_chi2": 40.602242843684415,
+      "consistency_dof": 4,
+      "consistency_p": 3.2489083329202105e-08,
+      "error_ppm": 30.491774003145554,
+      "gates": {
+        "band_consistency": false,
+        "both_local_4sigma": false,
+        "leave_one_out": false,
+        "limb_and_baseline": false,
+        "negative_controls": true,
+        "physical_model": false,
+        "same_peak_two_visits": false,
+        "spectral_consistency": false,
+        "sweep_family_4sigma": false
+      },
+      "informative_visits": 5,
+      "loo_z": {
+        "jw02334-o002": -7.220219656655289,
+        "jw06543-o001": -3.5573781773973425,
+        "jw06543-o002": -2.470689392425731,
+        "jw07073-o021": -3.7350422449191485,
+        "jw07073-o022": -1.7884193089379734
+      },
+      "mock_z": 0.1999366733889956,
+      "odd_even_z": 1.2741382911547132,
+      "one_sided_p": 1.0,
+      "sweep_family_p": 1.0,
+      "target_family_p": 1.0,
+      "upper95_ppm": 50.15451643616998,
+      "visit_amplitude_and_sigma_ppm": {
+        "jw02334-o002": [
+          -7.565668380750657,
+          42.2164530281807
+        ],
+        "jw06543-o001": [
+          11.793580848580838,
+          121.2915463237255
+        ],
+        "jw06543-o002": [
+          -688.9069725333613,
+          135.51113852331918
+        ],
+        "jw07073-o021": [
+          -69.4649044289784,
+          79.70703740383063
+        ],
+        "jw07073-o022": [
+          -367.54275094269775,
+          65.2836438924236
+        ]
+      },
+      "visit_z": {
+        "jw02334-o002": -0.17921136992964223,
+        "jw06543-o001": 0.09723332916462232,
+        "jw06543-o002": -5.083766397658981,
+        "jw07073-o021": -0.8715027768130296,
+        "jw07073-o022": -5.629936214166384
+      },
+      "visits_above_2": 0,
+      "z_H0": -0.5769565700447306,
+      "z_H1": -4.211853255191779,
+      "z_alternate_baseline": -1.9888741674453514,
+      "z_uniform_ld": -4.463268263419168
+    },
+    "CH4.3.3": {
+      "amplitude_ppm": 33.1960957145213,
+      "common_peak_repeats": false,
+      "competing_templates": [
+        "H2O.long",
+        "CO2.long",
+        "CO.long",
+        "SO2.long",
+        "NH3.long",
+        "H2S.long",
+        "C2H6.long",
+        "PH3.long",
+        "O3.long",
+        "DMS.long",
+        "CH3Cl.long",
+        "N2O.long",
+        "CS2.long",
+        "CO2.4.3"
+      ],
+      "conditional_information_fraction": 6.9123975263947295e-15,
+      "conditional_molecule_z": null,
+      "consistency_chi2": 2.962146356062074,
+      "consistency_dof": 3,
+      "consistency_p": 0.39749836105833813,
+      "error_ppm": 16.033686067828146,
+      "gates": {
+        "band_consistency": true,
+        "both_local_4sigma": false,
+        "leave_one_out": false,
+        "limb_and_baseline": false,
+        "negative_controls": true,
+        "physical_model": false,
+        "same_peak_two_visits": false,
+        "spectral_consistency": false,
+        "sweep_family_4sigma": false
+      },
+      "informative_visits": 4,
+      "loo_z": {
+        "jw02334-o001": 2.106239119312577,
+        "jw07073-o024": 2.2480070369826946,
+        "jw07073-o025": 1.3447804549217595,
+        "jw07073-o026": 1.1275697967922003
+      },
+      "mock_z": 1.130144565689028,
+      "odd_even_z": -0.3962472736605091,
+      "one_sided_p": 0.01599096693470864,
+      "sweep_family_p": 0.8656178952347529,
+      "target_family_p": 0.23496650746906328,
+      "upper95_ppm": 59.5691683779327,
+      "visit_amplitude_and_sigma_ppm": {
+        "jw02334-o001": [
+          -12.87739045264242,
+          69.04828781327431
+        ],
+        "jw07073-o024": [
+          3.8311197732733944,
+          37.13786496239018
+        ],
+        "jw07073-o025": [
+          96.98754515315147,
+          46.389125778908436
+        ],
+        "jw07073-o026": [
+          33.72259860094007,
+          20.03864880395051
+        ]
+      },
+      "visit_z": {
+        "jw02334-o001": -0.18649833124706075,
+        "jw07073-o024": 0.10315939748160537,
+        "jw07073-o025": 2.0907387997651905,
+        "jw07073-o026": 1.6828778692050252
+      },
+      "visits_above_2": 1,
+      "z_H0": 0.9317546045392329,
+      "z_H1": 2.0703970112730232,
+      "z_alternate_baseline": 2.0888027375066764,
+      "z_uniform_ld": 2.2008838981047107
+    },
+    "CH4.long": {
+      "amplitude_ppm": 30.54097431552723,
+      "common_peak_repeats": false,
+      "competing_templates": [
+        "H2O.long",
+        "CO2.long",
+        "CO.long",
+        "SO2.long",
+        "NH3.long",
+        "H2S.long",
+        "C2H6.long",
+        "PH3.long",
+        "O3.long",
+        "DMS.long",
+        "CH3Cl.long",
+        "N2O.long",
+        "CS2.long",
+        "CO2.4.3"
+      ],
+      "conditional_information_fraction": 2.855158073861765e-15,
+      "conditional_molecule_z": null,
+      "consistency_chi2": 0.7851785284338091,
+      "consistency_dof": 3,
+      "consistency_p": 0.8530087500639105,
+      "error_ppm": 19.679111476854878,
+      "gates": {
+        "band_consistency": true,
+        "both_local_4sigma": false,
+        "leave_one_out": false,
+        "limb_and_baseline": false,
+        "negative_controls": true,
+        "physical_model": false,
+        "same_peak_two_visits": false,
+        "spectral_consistency": false,
+        "sweep_family_4sigma": false
+      },
+      "informative_visits": 4,
+      "loo_z": {
+        "jw02334-o001": 1.6440000759405446,
+        "jw07073-o024": 1.5123512721561678,
+        "jw07073-o025": 1.139325940418726,
+        "jw07073-o026": 0.7935996489602158
+      },
+      "mock_z": 1.3537899513506564,
+      "odd_even_z": 0.021162109745565944,
+      "one_sided_p": 0.05613622839006973,
+      "sweep_family_p": 0.9994812090879961,
+      "target_family_p": 0.5897584570547935,
+      "upper95_ppm": 62.910239544677886,
+      "visit_amplitude_and_sigma_ppm": {
+        "jw02334-o001": [
+          -15.036233452642179,
+          63.734470849369444
+        ],
+        "jw07073-o024": [
+          20.709067308556513,
+          50.18915880299463
+        ],
+        "jw07073-o025": [
+          52.407356542790446,
+          47.13376735416168
+        ],
+        "jw07073-o026": [
+          34.22402654261078,
+          25.916428148761195
+        ]
+      },
+      "visit_z": {
+        "jw02334-o001": -0.2359199543396058,
+        "jw07073-o024": 0.41262033081377053,
+        "jw07073-o025": 1.1118855861659263,
+        "jw07073-o026": 1.320553370478512
+      },
+      "visits_above_2": 0,
+      "z_H0": 1.0344966957657513,
+      "z_H1": 1.551948844410342,
+      "z_alternate_baseline": 1.099596421075226,
+      "z_uniform_ld": 1.5329535793589761
+    },
+    "CH4.short": {
+      "amplitude_ppm": 38.27879975508167,
+      "common_peak_repeats": true,
+      "competing_templates": [
+        "H2O.short",
+        "CO2.short",
+        "CO.short",
+        "SO2.short",
+        "NH3.short",
+        "H2S.short",
+        "PH3.short",
+        "O3.short",
+        "CH3Cl.short",
+        "N2O.short",
+        "CS2.short"
+      ],
+      "conditional_information_fraction": 0.16168766420166394,
+      "conditional_molecule_z": -3.3241946197770296,
+      "consistency_chi2": 44.96148559293297,
+      "consistency_dof": 4,
+      "consistency_p": 4.049946496228299e-09,
+      "error_ppm": 19.15453847106509,
+      "gates": {
+        "band_consistency": false,
+        "both_local_4sigma": false,
+        "leave_one_out": false,
+        "limb_and_baseline": false,
+        "negative_controls": true,
+        "physical_model": false,
+        "same_peak_two_visits": true,
+        "spectral_consistency": false,
+        "sweep_family_4sigma": false
+      },
+      "informative_visits": 5,
+      "loo_z": {
+        "jw02334-o002": 1.416367607843694,
+        "jw06543-o001": 0.8993990060283745,
+        "jw06543-o002": 0.724359195250655,
+        "jw07073-o021": 3.141122372052054,
+        "jw07073-o022": 0.9613165623282134
+      },
+      "mock_z": 0.787538773553402,
+      "odd_even_z": 1.2059974539436666,
+      "one_sided_p": 0.012878221462685201,
+      "sweep_family_p": 0.9137891572699391,
+      "target_family_p": 0.27383005020065,
+      "upper95_ppm": 69.78521897736698,
+      "visit_amplitude_and_sigma_ppm": {
+        "jw02334-o002": [
+          28.771162207159424,
+          36.20092541631967
+        ],
+        "jw06543-o001": [
+          500.4607246178221,
+          87.69722466596816
+        ],
+        "jw06543-o002": [
+          172.9162043094339,
+          78.76269005240177
+        ],
+        "jw07073-o021": [
+          -84.29569815992632,
+          34.023731027446004
+        ],
+        "jw07073-o022": [
+          77.09528988061155,
+          35.19222205520442
+        ]
+      },
+      "visit_z": {
+        "jw02334-o002": 0.7947631690705108,
+        "jw06543-o001": 5.706688284880594,
+        "jw06543-o002": 2.1954075488583578,
+        "jw07073-o021": -2.4775559767953523,
+        "jw07073-o022": 2.190691163509815
+      },
+      "visits_above_2": 3,
+      "z_H0": -0.7235666868254799,
+      "z_H1": 1.9984193204605665,
+      "z_alternate_baseline": 1.3604746451618663,
+      "z_uniform_ld": 2.4182485025246336
+    },
+    "CO.long": {
+      "amplitude_ppm": 38.08818541714832,
+      "common_peak_repeats": false,
+      "competing_templates": [
+        "H2O.long",
+        "CO2.long",
+        "SO2.long",
+        "NH3.long",
+        "H2S.long",
+        "CH4.long",
+        "C2H6.long",
+        "PH3.long",
+        "O3.long",
+        "DMS.long",
+        "CH3Cl.long",
+        "N2O.long",
+        "CS2.long",
+        "CH4.3.3",
+        "CO2.4.3"
+      ],
+      "conditional_information_fraction": 0.0,
+      "conditional_molecule_z": null,
+      "consistency_chi2": 7.403642269236508,
+      "consistency_dof": 3,
+      "consistency_p": 0.060086675184326976,
+      "error_ppm": 22.393689060730278,
+      "gates": {
+        "band_consistency": true,
+        "both_local_4sigma": false,
+        "leave_one_out": false,
+        "limb_and_baseline": false,
+        "negative_controls": true,
+        "physical_model": false,
+        "same_peak_two_visits": false,
+        "spectral_consistency": false,
+        "sweep_family_4sigma": false
+      },
+      "informative_visits": 4,
+      "loo_z": {
+        "jw02334-o001": 2.762924433062366,
+        "jw07073-o024": 0.9823500326746888,
+        "jw07073-o025": 0.6140612736390875,
+        "jw07073-o026": 1.5581065497453295
+      },
+      "mock_z": 1.1499174435077408,
+      "odd_even_z": -0.6841541444110022,
+      "one_sided_p": 0.040328364130186,
+      "sweep_family_p": 0.9952088133420816,
+      "target_family_p": 0.47464790881486796,
+      "upper95_ppm": 74.92253444344675,
+      "visit_amplitude_and_sigma_ppm": {
+        "jw02334-o001": [
+          -57.101575355069635,
+          42.309030032244884
+        ],
+        "jw07073-o024": [
+          69.18226765004627,
+          42.196503058193194
+        ],
+        "jw07073-o025": [
+          93.98138178415692,
+          42.54334360007821
+        ],
+        "jw07073-o026": [
+          53.12698883498835,
+          55.785518270817654
+        ]
+      },
+      "visit_z": {
+        "jw02334-o001": -1.3496309253970358,
+        "jw07073-o024": 1.6395260895111856,
+        "jw07073-o025": 2.209073707690059,
+        "jw07073-o026": 0.9523437351083995
+      },
+      "visits_above_2": 1,
+      "z_H0": 0.6980518308323662,
+      "z_H1": 1.7008446135808863,
+      "z_alternate_baseline": 1.6037343935461958,
+      "z_uniform_ld": 1.6641153187315925
+    },
+    "CO.short": {
+      "amplitude_ppm": 59.92338783105176,
+      "common_peak_repeats": true,
+      "competing_templates": [
+        "H2O.short",
+        "CO2.short",
+        "SO2.short",
+        "NH3.short",
+        "H2S.short",
+        "CH4.short",
+        "PH3.short",
+        "O3.short",
+        "CH3Cl.short",
+        "N2O.short",
+        "CS2.short"
+      ],
+      "conditional_information_fraction": 0.024354675252058113,
+      "conditional_molecule_z": 4.218580238840733,
+      "consistency_chi2": 75.28929973167678,
+      "consistency_dof": 4,
+      "consistency_p": 1.7307154350927555e-15,
+      "error_ppm": 17.589749535943835,
+      "gates": {
+        "band_consistency": false,
+        "both_local_4sigma": false,
+        "leave_one_out": false,
+        "limb_and_baseline": false,
+        "negative_controls": true,
+        "physical_model": false,
+        "same_peak_two_visits": true,
+        "spectral_consistency": false,
+        "sweep_family_4sigma": false
+      },
+      "informative_visits": 5,
+      "loo_z": {
+        "jw02334-o002": 3.709171230017231,
+        "jw06543-o001": 2.2965980252042493,
+        "jw06543-o002": 2.376105913099567,
+        "jw07073-o021": 4.622061786722679,
+        "jw07073-o022": 0.872672703846207
+      },
+      "mock_z": 0.5120694740505611,
+      "odd_even_z": 1.3276683256668704,
+      "one_sided_p": 4.577566870622702e-05,
+      "sweep_family_p": 0.019225780856615346,
+      "target_family_p": 0.003509467934144071,
+      "upper95_ppm": 88.85595771424713,
+      "visit_amplitude_and_sigma_ppm": {
+        "jw02334-o002": [
+          7.881541276933435,
+          30.076661581818204
+        ],
+        "jw06543-o001": [
+          527.6585666840183,
+          79.56712687579065
+        ],
+        "jw06543-o002": [
+          199.61824269584392,
+          77.95269059564309
+        ],
+        "jw07073-o021": [
+          -77.50755646269754,
+          30.8442248167187
+        ],
+        "jw07073-o022": [
+          199.5247373284274,
+          36.44261837257423
+        ]
+      },
+      "visit_z": {
+        "jw02334-o002": 0.2620484077161657,
+        "jw06543-o001": 6.631615183337296,
+        "jw06543-o002": 2.5607614204274936,
+        "jw07073-o021": -2.512870948232928,
+        "jw07073-o022": 5.475038464266457
+      },
+      "visits_above_2": 3,
+      "z_H0": -0.184534429620077,
+      "z_H1": 3.4067220632449087,
+      "z_alternate_baseline": 2.6180657348755334,
+      "z_uniform_ld": 3.8119271134596624
+    },
+    "CO2.4.3": {
+      "amplitude_ppm": 1.8323024715849001,
+      "common_peak_repeats": false,
+      "competing_templates": [
+        "H2O.long",
+        "CO.long",
+        "SO2.long",
+        "NH3.long",
+        "H2S.long",
+        "CH4.long",
+        "C2H6.long",
+        "PH3.long",
+        "O3.long",
+        "DMS.long",
+        "CH3Cl.long",
+        "N2O.long",
+        "CS2.long",
+        "CH4.3.3"
+      ],
+      "conditional_information_fraction": 0.0,
+      "conditional_molecule_z": null,
+      "consistency_chi2": 4.984401448708635,
+      "consistency_dof": 3,
+      "consistency_p": 0.1729429166864907,
+      "error_ppm": 13.905079246647665,
+      "gates": {
+        "band_consistency": true,
+        "both_local_4sigma": false,
+        "leave_one_out": false,
+        "limb_and_baseline": false,
+        "negative_controls": true,
+        "physical_model": false,
+        "same_peak_two_visits": false,
+        "spectral_consistency": false,
+        "sweep_family_4sigma": false
+      },
+      "informative_visits": 4,
+      "loo_z": {
+        "jw02334-o001": 0.1796255325259808,
+        "jw07073-o024": 1.1117493130162883,
+        "jw07073-o025": -0.3006406715983891,
+        "jw07073-o026": -0.6475524452394585
+      },
+      "mock_z": 0.25774607018518875,
+      "odd_even_z": -1.1354577522792257,
+      "one_sided_p": 0.4364557425576392,
+      "sweep_family_p": 1.0,
+      "target_family_p": 1.0,
+      "upper95_ppm": 24.704127690750298,
+      "visit_amplitude_and_sigma_ppm": {
+        "jw02334-o001": [
+          -1.6717714795554406,
+          27.489614570438164
+        ],
+        "jw07073-o024": [
+          -48.244183723662545,
+          28.3041032473327
+        ],
+        "jw07073-o025": [
+          20.706856426137836,
+          29.114142906639664
+        ],
+        "jw07073-o026": [
+          33.42247730034927,
+          26.53147788165857
+        ]
+      },
+      "visit_z": {
+        "jw02334-o001": -0.06081465694150669,
+        "jw07073-o024": -1.7044943378733943,
+        "jw07073-o025": 0.7112301568532696,
+        "jw07073-o026": 1.259729195992301
+      },
+      "visits_above_2": 0,
+      "z_H0": -1.3605299886933053,
+      "z_H1": 0.13177217037627778,
+      "z_alternate_baseline": 0.022648825348688745,
+      "z_uniform_ld": 0.7103453818767761
+    },
+    "CO2.long": {
+      "amplitude_ppm": 0.23139420411658815,
+      "common_peak_repeats": false,
+      "competing_templates": [
+        "H2O.long",
+        "CO.long",
+        "SO2.long",
+        "NH3.long",
+        "H2S.long",
+        "CH4.long",
+        "C2H6.long",
+        "PH3.long",
+        "O3.long",
+        "DMS.long",
+        "CH3Cl.long",
+        "N2O.long",
+        "CS2.long",
+        "CH4.3.3"
+      ],
+      "conditional_information_fraction": 0.0,
+      "conditional_molecule_z": null,
+      "consistency_chi2": 5.773628346569729,
+      "consistency_dof": 4,
+      "consistency_p": 0.2167036927401284,
+      "error_ppm": 14.08613777935208,
+      "gates": {
+        "band_consistency": true,
+        "both_local_4sigma": false,
+        "leave_one_out": false,
+        "limb_and_baseline": false,
+        "negative_controls": true,
+        "physical_model": false,
+        "same_peak_two_visits": false,
+        "spectral_consistency": false,
+        "sweep_family_4sigma": false
+      },
+      "informative_visits": 5,
+      "loo_z": {
+        "jw02334-o001": 0.142320516596736,
+        "jw02334-o002": 0.01639909128401553,
+        "jw07073-o024": 0.9861178539584061,
+        "jw07073-o025": -0.4393051897387825,
+        "jw07073-o026": -0.5475579430022582
+      },
+      "mock_z": 0.2659461717927865,
+      "odd_even_z": -1.2096423352521577,
+      "one_sided_p": 0.4843981262492943,
+      "sweep_family_p": 1.0,
+      "target_family_p": 1.0,
+      "upper95_ppm": 23.401034275034974,
+      "visit_amplitude_and_sigma_ppm": {
+        "jw02334-o001": [
+          -2.6628406824398665,
+          27.783606214791263
+        ],
+        "jw02334-o002": [
+          -166.30998195137633,
+          188.21122309085175
+        ],
+        "jw07073-o024": [
+          -51.059928891596876,
+          29.142191869793407
+        ],
+        "jw07073-o025": [
+          24.753464001445288,
+          29.016739705613773
+        ],
+        "jw07073-o026": [
+          29.633180253990776,
+          27.206759201331298
+        ]
+      },
+      "visit_z": {
+        "jw02334-o001": -0.09584215460922564,
+        "jw02334-o002": -0.8836347759724008,
+        "jw07073-o024": -1.7520963803866014,
+        "jw07073-o025": 0.8530753024832874,
+        "jw07073-o026": 1.0891844939966515
+      },
+      "visits_above_2": 0,
+      "z_H0": -1.4079860352673583,
+      "z_H1": 0.01642708652585901,
+      "z_alternate_baseline": -0.22695063756299982,
+      "z_uniform_ld": 0.5166831311174731
+    },
+    "CO2.short": {
+      "amplitude_ppm": -150.2005630616819,
+      "common_peak_repeats": false,
+      "competing_templates": [
+        "H2O.short",
+        "CO.short",
+        "SO2.short",
+        "NH3.short",
+        "H2S.short",
+        "CH4.short",
+        "PH3.short",
+        "O3.short",
+        "CH3Cl.short",
+        "N2O.short",
+        "CS2.short"
+      ],
+      "conditional_information_fraction": 0.0011336330896755632,
+      "conditional_molecule_z": 1.6496243721727817,
+      "consistency_chi2": 50.768128300148646,
+      "consistency_dof": 4,
+      "consistency_p": 2.495644411659939e-10,
+      "error_ppm": 31.32756116485939,
+      "gates": {
+        "band_consistency": false,
+        "both_local_4sigma": false,
+        "leave_one_out": false,
+        "limb_and_baseline": false,
+        "negative_controls": true,
+        "physical_model": false,
+        "same_peak_two_visits": false,
+        "spectral_consistency": false,
+        "sweep_family_4sigma": false
+      },
+      "informative_visits": 5,
+      "loo_z": {
+        "jw02334-o002": -5.804358198127984,
+        "jw06543-o001": -2.2553474402395923,
+        "jw06543-o002": -2.581051752768905,
+        "jw07073-o021": -4.200482008886432,
+        "jw07073-o022": -2.574959227663967
+      },
+      "mock_z": 0.2667935866249053,
+      "odd_even_z": 1.1401395565857946,
+      "one_sided_p": 1.0,
+      "sweep_family_p": 1.0,
+      "target_family_p": 1.0,
+      "upper95_ppm": 51.529264292263626,
+      "visit_amplitude_and_sigma_ppm": {
+        "jw02334-o002": [
+          -11.416761065383179,
+          47.00140754755697
+        ],
+        "jw06543-o001": [
+          -888.4365578740156,
+          133.0920105031506
+        ],
+        "jw06543-o002": [
+          -192.88810419076395,
+          105.30284526304798
+        ],
+        "jw07073-o021": [
+          11.74988366870702,
+          79.68771365489536
+        ],
+        "jw07073-o022": [
+          -313.46237862232203,
+          61.76179885013632
+        ]
+      },
+      "visit_z": {
+        "jw02334-o002": -0.24290253550027133,
+        "jw06543-o001": -6.675356052668425,
+        "jw06543-o002": -1.8317463664816156,
+        "jw07073-o021": 0.14744912521386166,
+        "jw07073-o022": -5.075344055035246
+      },
+      "visits_above_2": 0,
+      "z_H0": -0.3134076205305973,
+      "z_H1": -4.794518228573892,
+      "z_alternate_baseline": -1.8906262491641777,
+      "z_uniform_ld": -5.278383918111661
+    },
+    "CS2.long": {
+      "amplitude_ppm": 8.178689166533436,
+      "common_peak_repeats": false,
+      "competing_templates": [
+        "H2O.long",
+        "CO2.long",
+        "CO.long",
+        "SO2.long",
+        "NH3.long",
+        "H2S.long",
+        "CH4.long",
+        "C2H6.long",
+        "PH3.long",
+        "O3.long",
+        "DMS.long",
+        "CH3Cl.long",
+        "N2O.long",
+        "CH4.3.3",
+        "CO2.4.3"
+      ],
+      "conditional_information_fraction": 3.152498336616576e-16,
+      "conditional_molecule_z": null,
+      "consistency_chi2": 4.367486124685678,
+      "consistency_dof": 4,
+      "consistency_p": 0.3585505968200043,
+      "error_ppm": 38.1291653489691,
+      "gates": {
+        "band_consistency": true,
+        "both_local_4sigma": false,
+        "leave_one_out": false,
+        "limb_and_baseline": false,
+        "negative_controls": true,
+        "physical_model": false,
+        "same_peak_two_visits": false,
+        "spectral_consistency": false,
+        "sweep_family_4sigma": false
+      },
+      "informative_visits": 5,
+      "loo_z": {
+        "jw02334-o001": 2.114250198718835,
+        "jw02334-o002": 1.7523643289412816,
+        "jw07073-o024": -0.11329517006900644,
+        "jw07073-o025": 2.0920889850477384,
+        "jw07073-o026": 2.2554704091243067
+      },
+      "mock_z": -0.3302337539664792,
+      "odd_even_z": -0.6096306122837735,
+      "one_sided_p": 0.41361368387323194,
+      "sweep_family_p": 1.0,
+      "target_family_p": 0.9999847414437646,
+      "upper95_ppm": 70.89559930744666,
+      "visit_amplitude_and_sigma_ppm": {
+        "jw02334-o001": [
+          134.25165889523547,
+          182.73104261451505
+        ],
+        "jw02334-o002": [
+          -39.29047252613431,
+          44.46460641263811
+        ],
+        "jw07073-o024": [
+          165.82336955402164,
+          139.2047663068554
+        ],
+        "jw07073-o025": [
+          137.86343109586002,
+          129.39742585679872
+        ],
+        "jw07073-o026": [
+          114.95855692043936,
+          156.6169299549275
+        ]
+      },
+      "visit_z": {
+        "jw02334-o001": 0.7346954134030171,
+        "jw02334-o002": -0.8836347759724426,
+        "jw07073-o024": 1.1912190505638984,
+        "jw07073-o025": 1.0654263806486417,
+        "jw07073-o026": 0.7340110481895097
+      },
+      "visits_above_2": 0,
+      "z_H0": -1.0369728378128482,
+      "z_H1": 0.2144995593708836,
+      "z_alternate_baseline": 0.384060830374786,
+      "z_uniform_ld": -1.0802707501150637
+    },
+    "CS2.short": {
+      "amplitude_ppm": -42.823548071528464,
+      "common_peak_repeats": false,
+      "competing_templates": [
+        "H2O.short",
+        "CO2.short",
+        "CO.short",
+        "SO2.short",
+        "NH3.short",
+        "H2S.short",
+        "CH4.short",
+        "PH3.short",
+        "O3.short",
+        "CH3Cl.short",
+        "N2O.short"
+      ],
+      "conditional_information_fraction": 6.548384990075317e-14,
+      "conditional_molecule_z": null,
+      "consistency_chi2": 38.909146397264315,
+      "consistency_dof": 4,
+      "consistency_p": 7.274055897545005e-08,
+      "error_ppm": 34.08084026479152,
+      "gates": {
+        "band_consistency": false,
+        "both_local_4sigma": false,
+        "leave_one_out": false,
+        "limb_and_baseline": false,
+        "negative_controls": true,
+        "physical_model": false,
+        "same_peak_two_visits": false,
+        "spectral_consistency": false,
+        "sweep_family_4sigma": false
+      },
+      "informative_visits": 5,
+      "loo_z": {
+        "jw02334-o002": -3.2287938670617837,
+        "jw06543-o001": -3.9173857726377976,
+        "jw06543-o002": -0.6460895419535033,
+        "jw07073-o021": -3.628770875079801,
+        "jw07073-o022": 0.37907026737069066
+      },
+      "mock_z": 0.2699749011955798,
+      "odd_even_z": 1.3203292009246317,
+      "one_sided_p": 0.9072279780887132,
+      "sweep_family_p": 1.0,
+      "target_family_p": 1.0,
+      "upper95_ppm": 56.05800643290339,
+      "visit_amplitude_and_sigma_ppm": {
+        "jw02334-o002": [
+          54.935735928502616,
+          66.28599751425708
+        ],
+        "jw06543-o001": [
+          194.5713952883095,
+          112.28308737728341
+        ],
+        "jw06543-o002": [
+          -681.4645652536994,
+          130.89735207617665
+        ],
+        "jw07073-o021": [
+          95.19175643563922,
+          67.34389429442483
+        ],
+        "jw07073-o022": [
+          -167.24205008650827,
+          60.28223677950103
+        ]
+      },
+      "visit_z": {
+        "jw02334-o002": 0.8287683370335764,
+        "jw06543-o001": 1.7328646711906703,
+        "jw06543-o002": -5.206098935119148,
+        "jw07073-o021": 1.4135172524990112,
+        "jw07073-o022": -2.774317261953009
+      },
+      "visits_above_2": 0,
+      "z_H0": 0.9756778077434203,
+      "z_H1": -1.256528528604646,
+      "z_alternate_baseline": -0.7133009658192467,
+      "z_uniform_ld": -1.4110809386974852
+    },
+    "DMS.long": {
+      "amplitude_ppm": 15.66018841688971,
+      "common_peak_repeats": false,
+      "competing_templates": [
+        "H2O.long",
+        "CO2.long",
+        "CO.long",
+        "SO2.long",
+        "NH3.long",
+        "H2S.long",
+        "CH4.long",
+        "C2H6.long",
+        "PH3.long",
+        "O3.long",
+        "CH3Cl.long",
+        "N2O.long",
+        "CS2.long",
+        "CH4.3.3",
+        "CO2.4.3"
+      ],
+      "conditional_information_fraction": 0.0,
+      "conditional_molecule_z": null,
+      "consistency_chi2": 2.442690508155768,
+      "consistency_dof": 3,
+      "consistency_p": 0.48573727360600494,
+      "error_ppm": 12.8220815656385,
+      "gates": {
+        "band_consistency": true,
+        "both_local_4sigma": false,
+        "leave_one_out": false,
+        "limb_and_baseline": false,
+        "negative_controls": true,
+        "physical_model": false,
+        "same_peak_two_visits": false,
+        "spectral_consistency": false,
+        "sweep_family_4sigma": false
+      },
+      "informative_visits": 4,
+      "loo_z": {
+        "jw02334-o001": 1.2782468832011031,
+        "jw07073-o024": 1.3266568411831112,
+        "jw07073-o025": 0.40122139986458777,
+        "jw07073-o026": 0.80836988875592
+      },
+      "mock_z": 1.3153448501658538,
+      "odd_even_z": -0.7935971368116332,
+      "one_sided_p": 0.10258327357065475,
+      "sweep_family_p": 1.0,
+      "target_family_p": 0.8297450295253063,
+      "upper95_ppm": 36.75064056845646,
+      "visit_amplitude_and_sigma_ppm": {
+        "jw02334-o001": [
+          -15.904788720710945,
+          40.59765179906073
+        ],
+        "jw07073-o024": [
+          0.4320658487052577,
+          32.190550596857086
+        ],
+        "jw07073-o025": [
+          57.05927480059978,
+          32.65300401090386
+        ],
+        "jw07073-o026": [
+          14.266136032437602,
+          16.72987534877558
+        ]
+      },
+      "visit_z": {
+        "jw02334-o001": -0.39176622331341154,
+        "jw07073-o024": 0.013422132914602657,
+        "jw07073-o025": 1.7474433525793192,
+        "jw07073-o026": 0.8527341498382239
+      },
+      "visits_above_2": 0,
+      "z_H0": 0.3208753182865155,
+      "z_H1": 1.2213452501235809,
+      "z_alternate_baseline": 0.7020339536566773,
+      "z_uniform_ld": 1.601248046049866
+    },
+    "H2O.long": {
+      "amplitude_ppm": -20.835055048821328,
+      "common_peak_repeats": false,
+      "competing_templates": [
+        "CO2.long",
+        "CO.long",
+        "SO2.long",
+        "NH3.long",
+        "H2S.long",
+        "CH4.long",
+        "C2H6.long",
+        "PH3.long",
+        "O3.long",
+        "DMS.long",
+        "CH3Cl.long",
+        "N2O.long",
+        "CS2.long",
+        "CH4.3.3",
+        "CO2.4.3"
+      ],
+      "conditional_information_fraction": 0.0,
+      "conditional_molecule_z": null,
+      "consistency_chi2": 6.678775281715756,
+      "consistency_dof": 4,
+      "consistency_p": 0.15386889054524516,
+      "error_ppm": 13.184824703585882,
+      "gates": {
+        "band_consistency": true,
+        "both_local_4sigma": false,
+        "leave_one_out": false,
+        "limb_and_baseline": false,
+        "negative_controls": true,
+        "physical_model": false,
+        "same_peak_two_visits": false,
+        "spectral_consistency": false,
+        "sweep_family_4sigma": false
+      },
+      "informative_visits": 5,
+      "loo_z": {
+        "jw02334-o001": -1.3361606456810704,
+        "jw02334-o002": -1.5883328444618419,
+        "jw07073-o024": -1.81300233133907,
+        "jw07073-o025": -1.268578401620283,
+        "jw07073-o026": 0.6039592055083028
+      },
+      "mock_z": 0.029278298389350914,
+      "odd_even_z": 0.14463188377218578,
+      "one_sided_p": 0.9521491676457574,
+      "sweep_family_p": 1.0,
+      "target_family_p": 1.0,
+      "upper95_ppm": 21.68711165299205,
+      "visit_amplitude_and_sigma_ppm": {
+        "jw02334-o001": [
+          16.00304034075451,
+          52.166821095022236
+        ],
+        "jw02334-o002": [
+          -18.32486515751484,
+          20.738053385627715
+        ],
+        "jw07073-o024": [
+          0.7725063405880356,
+          27.394404297102934
+        ],
+        "jw07073-o025": [
+          4.57262906320299,
+          35.428714213460175
+        ],
+        "jw07073-o026": [
+          -94.35011275671663,
+          32.78193828638272
+        ]
+      },
+      "visit_z": {
+        "jw02334-o001": 0.30676663835054957,
+        "jw02334-o002": -0.8836347759724974,
+        "jw07073-o024": 0.028199421028101388,
+        "jw07073-o025": 0.1290656227503098,
+        "jw07073-o026": -2.8781126952431824
+      },
+      "visits_above_2": 0,
+      "z_H0": -0.749506048699023,
+      "z_H1": -1.5802299626444645,
+      "z_alternate_baseline": -3.2445444056228396,
+      "z_uniform_ld": -1.9993171549982938
+    },
+    "H2O.short": {
+      "amplitude_ppm": 0.14832096374358422,
+      "common_peak_repeats": false,
+      "competing_templates": [
+        "CO2.short",
+        "CO.short",
+        "SO2.short",
+        "NH3.short",
+        "H2S.short",
+        "CH4.short",
+        "PH3.short",
+        "O3.short",
+        "CH3Cl.short",
+        "N2O.short",
+        "CS2.short"
+      ],
+      "conditional_information_fraction": 0.10811609930596301,
+      "conditional_molecule_z": -1.257513318061566,
+      "consistency_chi2": 41.785207384586094,
+      "consistency_dof": 4,
+      "consistency_p": 1.8482253353371525e-08,
+      "error_ppm": 20.9146499984948,
+      "gates": {
+        "band_consistency": false,
+        "both_local_4sigma": false,
+        "leave_one_out": false,
+        "limb_and_baseline": false,
+        "negative_controls": true,
+        "physical_model": false,
+        "same_peak_two_visits": false,
+        "spectral_consistency": false,
+        "sweep_family_4sigma": false
+      },
+      "informative_visits": 5,
+      "loo_z": {
+        "jw02334-o002": -1.6172353750804416,
+        "jw06543-o001": -4.768803847163368,
+        "jw06543-o002": -0.10115520033965647,
+        "jw07073-o021": -1.603129559924514,
+        "jw07073-o022": 0.1535012905707215
+      },
+      "mock_z": 0.7646532911533711,
+      "odd_even_z": -0.22111556825558545,
+      "one_sided_p": 0.49506385705784517,
+      "sweep_family_p": 1.0,
+      "target_family_p": 1.0,
+      "upper95_ppm": 34.54986667236775,
+      "visit_amplitude_and_sigma_ppm": {
+        "jw02334-o002": [
+          29.013453775368742,
+          31.76154255143716
+        ],
+        "jw06543-o001": [
+          -88.00099519963399,
+          88.1701737690207
+        ],
+        "jw06543-o002": [
+          -644.6552360276875,
+          109.3695024271437
+        ],
+        "jw07073-o021": [
+          121.62820076673079,
+          53.50351951031758
+        ],
+        "jw07073-o022": [
+          -7.768527088390679,
+          36.92894893364567
+        ]
+      },
+      "visit_z": {
+        "jw02334-o002": 0.9134774776250887,
+        "jw06543-o001": -0.9980812267668892,
+        "jw06543-o002": -5.894286997027561,
+        "jw07073-o021": 2.2732747654717573,
+        "jw07073-o022": -0.21036415367112804
+      },
+      "visits_above_2": 1,
+      "z_H0": 2.380075585510997,
+      "z_H1": 0.007091725835921648,
+      "z_alternate_baseline": 0.2780679309344593,
+      "z_uniform_ld": 0.04535210107909856
+    },
+    "H2S.long": {
+      "amplitude_ppm": -8.082934206159287,
+      "common_peak_repeats": false,
+      "competing_templates": [
+        "H2O.long",
+        "CO2.long",
+        "CO.long",
+        "SO2.long",
+        "NH3.long",
+        "CH4.long",
+        "C2H6.long",
+        "PH3.long",
+        "O3.long",
+        "DMS.long",
+        "CH3Cl.long",
+        "N2O.long",
+        "CS2.long",
+        "CH4.3.3",
+        "CO2.4.3"
+      ],
+      "conditional_information_fraction": 5.43869294292522e-16,
+      "conditional_molecule_z": null,
+      "consistency_chi2": 1.7752279836997005,
+      "consistency_dof": 4,
+      "consistency_p": 0.7770112899814778,
+      "error_ppm": 20.445677702719113,
+      "gates": {
+        "band_consistency": true,
+        "both_local_4sigma": false,
+        "leave_one_out": false,
+        "limb_and_baseline": false,
+        "negative_controls": true,
+        "physical_model": false,
+        "same_peak_two_visits": false,
+        "spectral_consistency": false,
+        "sweep_family_4sigma": false
+      },
+      "informative_visits": 5,
+      "loo_z": {
+        "jw02334-o001": -0.6647188195068174,
+        "jw02334-o002": -0.3972634787835615,
+        "jw07073-o024": -0.4100021303470266,
+        "jw07073-o025": -0.07341044724023102,
+        "jw07073-o026": 0.04906611449959485
+      },
+      "mock_z": -1.5298434165258068,
+      "odd_even_z": 1.5652734006220568,
+      "one_sided_p": 0.6588034240200192,
+      "sweep_family_p": 1.0,
+      "target_family_p": 1.0,
+      "upper95_ppm": 33.630154752028346,
+      "visit_amplitude_and_sigma_ppm": {
+        "jw02334-o001": [
+          40.60088483749369,
+          54.02219827050391
+        ],
+        "jw02334-o002": [
+          -244.19901642700455,
+          276.357408136472
+        ],
+        "jw07073-o024": [
+          -2.5060085357938053,
+          47.99344613244026
+        ],
+        "jw07073-o025": [
+          -26.575465793304286,
+          42.84639615901794
+        ],
+        "jw07073-o026": [
+          -13.697690534874543,
+          30.74979033459771
+        ]
+      },
+      "visit_z": {
+        "jw02334-o001": 0.7515592874283635,
+        "jw02334-o002": -0.8836347759724725,
+        "jw07073-o024": -0.05221564062889654,
+        "jw07073-o025": -0.6202497333655193,
+        "jw07073-o026": -0.44545638802170223
+      },
+      "visits_above_2": 0,
+      "z_H0": 0.9563058364035878,
+      "z_H1": -0.39533706457107654,
+      "z_alternate_baseline": 0.10019649668614045,
+      "z_uniform_ld": -0.769415057849759
+    },
+    "H2S.short": {
+      "amplitude_ppm": 17.92299701021426,
+      "common_peak_repeats": false,
+      "competing_templates": [
+        "H2O.short",
+        "CO2.short",
+        "CO.short",
+        "SO2.short",
+        "NH3.short",
+        "CH4.short",
+        "PH3.short",
+        "O3.short",
+        "CH3Cl.short",
+        "N2O.short",
+        "CS2.short"
+      ],
+      "conditional_information_fraction": 0.28991994775029767,
+      "conditional_molecule_z": -0.9738417310858927,
+      "consistency_chi2": 27.238615945451937,
+      "consistency_dof": 4,
+      "consistency_p": 1.7788384785360485e-05,
+      "error_ppm": 11.845387600987777,
+      "gates": {
+        "band_consistency": false,
+        "both_local_4sigma": false,
+        "leave_one_out": false,
+        "limb_and_baseline": false,
+        "negative_controls": true,
+        "physical_model": false,
+        "same_peak_two_visits": false,
+        "spectral_consistency": false,
+        "sweep_family_4sigma": false
+      },
+      "informative_visits": 5,
+      "loo_z": {
+        "jw02334-o002": 2.8429624704985152,
+        "jw06543-o001": 2.048819879796087,
+        "jw06543-o002": 1.9628391856732987,
+        "jw07073-o021": -0.5511727107643345,
+        "jw07073-o022": 1.8173859078908303
+      },
+      "mock_z": -1.5665423665291085,
+      "odd_even_z": -0.123834877137309,
+      "one_sided_p": 0.038726215725468055,
+      "sweep_family_p": 0.9997253459877626,
+      "target_family_p": 0.620855394662557,
+      "upper95_ppm": 37.406930187249415,
+      "visit_amplitude_and_sigma_ppm": {
+        "jw02334-o002": [
+          12.18431370264031,
+          35.42323495256853
+        ],
+        "jw06543-o001": [
+          174.49551401122784,
+          35.499025696188056
+        ],
+        "jw06543-o002": [
+          -110.6166760501136,
+          48.9005266754958
+        ],
+        "jw07073-o021": [
+          4.653128369752431,
+          24.86855711101861
+        ],
+        "jw07073-o022": [
+          5.224266309846138,
+          16.899965900560787
+        ]
+      },
+      "visit_z": {
+        "jw02334-o002": 0.34396389033793845,
+        "jw06543-o001": 4.915501498678187,
+        "jw06543-o002": -2.2620753511340794,
+        "jw07073-o021": 0.18710890016577403,
+        "jw07073-o022": 0.30912880774941587
+      },
+      "visits_above_2": 1,
+      "z_H0": 4.232452021329629,
+      "z_H1": 1.5130781375798692,
+      "z_alternate_baseline": 2.4859756944282223,
+      "z_uniform_ld": 1.6469637323553665
+    },
+    "N2O.long": {
+      "amplitude_ppm": 7.443453914888156,
+      "common_peak_repeats": false,
+      "competing_templates": [
+        "H2O.long",
+        "CO2.long",
+        "CO.long",
+        "SO2.long",
+        "NH3.long",
+        "H2S.long",
+        "CH4.long",
+        "C2H6.long",
+        "PH3.long",
+        "O3.long",
+        "DMS.long",
+        "CH3Cl.long",
+        "CS2.long",
+        "CH4.3.3",
+        "CO2.4.3"
+      ],
+      "conditional_information_fraction": 0.0,
+      "conditional_molecule_z": null,
+      "consistency_chi2": 4.7201361061721485,
+      "consistency_dof": 4,
+      "consistency_p": 0.3172367858502449,
+      "error_ppm": 19.718329488470765,
+      "gates": {
+        "band_consistency": true,
+        "both_local_4sigma": false,
+        "leave_one_out": false,
+        "limb_and_baseline": false,
+        "negative_controls": true,
+        "physical_model": false,
+        "same_peak_two_visits": false,
+        "spectral_consistency": false,
+        "sweep_family_4sigma": false
+      },
+      "informative_visits": 5,
+      "loo_z": {
+        "jw02334-o001": -0.38452461081106515,
+        "jw02334-o002": 0.34380283204527445,
+        "jw07073-o024": 0.9165748764546979,
+        "jw07073-o025": 0.8319336764300391,
+        "jw07073-o026": -0.06496874099284246
+      },
+      "mock_z": -0.5706920620387758,
+      "odd_even_z": 0.006797110962198719,
+      "one_sided_p": 0.33318583395639106,
+      "sweep_family_p": 1.0,
+      "target_family_p": 0.999740604543998,
+      "upper95_ppm": 39.87722704731725,
+      "visit_amplitude_and_sigma_ppm": {
+        "jw02334-o001": [
+          46.004806126609466,
+          37.236873055876416
+        ],
+        "jw02334-o002": [
+          -648.6255643599723,
+          734.0425954220082
+        ],
+        "jw07073-o024": [
+          -33.02955890436644,
+          39.59815233156568
+        ],
+        "jw07073-o025": [
+          -32.42977140082595,
+          40.973574398068486
+        ],
+        "jw07073-o026": [
+          44.763082196649506,
+          40.3081599430993
+        ]
+      },
+      "visit_z": {
+        "jw02334-o001": 1.2354637312745402,
+        "jw02334-o002": -0.883634775972464,
+        "jw07073-o024": -0.8341186888671296,
+        "jw07073-o025": -0.7914801644045657,
+        "jw07073-o026": 1.1105215981041796
+      },
+      "visits_above_2": 0,
+      "z_H0": -0.07705121692750729,
+      "z_H1": 0.37748907275539323,
+      "z_alternate_baseline": 1.2907709992382685,
+      "z_uniform_ld": 0.28470335081040943
+    },
+    "N2O.short": {
+      "amplitude_ppm": -36.02012206970847,
+      "common_peak_repeats": false,
+      "competing_templates": [
+        "H2O.short",
+        "CO2.short",
+        "CO.short",
+        "SO2.short",
+        "NH3.short",
+        "H2S.short",
+        "CH4.short",
+        "PH3.short",
+        "O3.short",
+        "CH3Cl.short",
+        "CS2.short"
+      ],
+      "conditional_information_fraction": 3.5947933183831343e-14,
+      "conditional_molecule_z": null,
+      "consistency_chi2": 38.77084083852716,
+      "consistency_dof": 4,
+      "consistency_p": 7.768524774947523e-08,
+      "error_ppm": 33.58212401616351,
+      "gates": {
+        "band_consistency": false,
+        "both_local_4sigma": false,
+        "leave_one_out": false,
+        "limb_and_baseline": false,
+        "negative_controls": true,
+        "physical_model": false,
+        "same_peak_two_visits": false,
+        "spectral_consistency": false,
+        "sweep_family_4sigma": false
+      },
+      "informative_visits": 5,
+      "loo_z": {
+        "jw02334-o002": -3.023120321714905,
+        "jw06543-o001": -3.930961420492344,
+        "jw06543-o002": -0.49345064835699703,
+        "jw07073-o021": -3.519680945528281,
+        "jw07073-o022": 0.49343557264050736
+      },
+      "mock_z": 0.26890591849371026,
+      "odd_even_z": 1.2989855227893272,
+      "one_sided_p": 0.8693715000686635,
+      "sweep_family_p": 1.0,
+      "target_family_p": 1.0,
+      "upper95_ppm": 55.23769101648262,
+      "visit_amplitude_and_sigma_ppm": {
+        "jw02334-o002": [
+          55.85825724832529,
+          64.76204572124418
+        ],
+        "jw06543-o001": [
+          201.1081455824109,
+          111.60721056529509
+        ],
+        "jw06543-o002": [
+          -671.6147531967902,
+          129.76880788859313
+        ],
+        "jw07073-o021": [
+          98.97090033204516,
+          66.25858924042478
+        ],
+        "jw07073-o022": [
+          -156.90145076946453,
+          59.67186309702735
+        ]
+      },
+      "visit_z": {
+        "jw02334-o002": 0.8625153301789824,
+        "jw06543-o001": 1.8019278912517382,
+        "jw06543-o002": -5.175471395047207,
+        "jw07073-o021": 1.4937067249186524,
+        "jw07073-o022": -2.629404255642905
+      },
+      "visits_above_2": 0,
+      "z_H0": 1.0478726121608029,
+      "z_H1": -1.072598089756667,
+      "z_alternate_baseline": -0.6304461804339162,
+      "z_uniform_ld": -1.218822999925847
+    },
+    "NH3.long": {
+      "amplitude_ppm": -16.176245223409705,
+      "common_peak_repeats": false,
+      "competing_templates": [
+        "H2O.long",
+        "CO2.long",
+        "CO.long",
+        "SO2.long",
+        "H2S.long",
+        "CH4.long",
+        "C2H6.long",
+        "PH3.long",
+        "O3.long",
+        "DMS.long",
+        "CH3Cl.long",
+        "N2O.long",
+        "CS2.long",
+        "CH4.3.3",
+        "CO2.4.3"
+      ],
+      "conditional_information_fraction": 1.6079327881672597e-15,
+      "conditional_molecule_z": null,
+      "consistency_chi2": 0.8595740785286905,
+      "consistency_dof": 4,
+      "consistency_p": 0.9302875661896152,
+      "error_ppm": 15.22259952110874,
+      "gates": {
+        "band_consistency": true,
+        "both_local_4sigma": false,
+        "leave_one_out": false,
+        "limb_and_baseline": false,
+        "negative_controls": true,
+        "physical_model": false,
+        "same_peak_two_visits": false,
+        "spectral_consistency": false,
+        "sweep_family_4sigma": false
+      },
+      "informative_visits": 5,
+      "loo_z": {
+        "jw02334-o001": 0.183976336279734,
+        "jw02334-o002": -0.48034629440284476,
+        "jw07073-o024": -1.0341502491481316,
+        "jw07073-o025": 0.5510870865304206,
+        "jw07073-o026": -0.0010774314150209729
+      },
+      "mock_z": -1.017865776980727,
+      "odd_even_z": -0.20474034941379352,
+      "one_sided_p": 0.861742221950959,
+      "sweep_family_p": 1.0,
+      "target_family_p": 1.0,
+      "upper95_ppm": 25.038953712693797,
+      "visit_amplitude_and_sigma_ppm": {
+        "jw02334-o001": [
+          -1.7569400627672642,
+          69.07177389181355
+        ],
+        "jw02334-o002": [
+          -18.32486515751484,
+          20.738053385627715
+        ],
+        "jw07073-o024": [
+          -13.135530400391264,
+          51.92046396424157
+        ],
+        "jw07073-o025": [
+          -60.97691919577714,
+          57.28588935315326
+        ],
+        "jw07073-o026": [
+          -3.0552892361637336,
+          30.08406145424377
+        ]
+      },
+      "visit_z": {
+        "jw02334-o001": -0.025436440441201674,
+        "jw02334-o002": -0.8836347759724974,
+        "jw07073-o024": -0.25299331703657174,
+        "jw07073-o025": -1.0644317454839465,
+        "jw07073-o026": -0.10155840297064488
+      },
+      "visits_above_2": 0,
+      "z_H0": -0.17288159083434845,
+      "z_H1": -1.0626467050505122,
+      "z_alternate_baseline": -0.7789916908452387,
+      "z_uniform_ld": -2.1860080536709456
+    },
+    "NH3.short": {
+      "amplitude_ppm": -18.114974477597166,
+      "common_peak_repeats": false,
+      "competing_templates": [
+        "H2O.short",
+        "CO2.short",
+        "CO.short",
+        "SO2.short",
+        "H2S.short",
+        "CH4.short",
+        "PH3.short",
+        "O3.short",
+        "CH3Cl.short",
+        "N2O.short",
+        "CS2.short"
+      ],
+      "conditional_information_fraction": 0.06041290181879565,
+      "conditional_molecule_z": -2.453065734089924,
+      "consistency_chi2": 27.420228578122888,
+      "consistency_dof": 4,
+      "consistency_p": 1.6345155814204116e-05,
+      "error_ppm": 15.98704936922049,
+      "gates": {
+        "band_consistency": false,
+        "both_local_4sigma": false,
+        "leave_one_out": false,
+        "limb_and_baseline": false,
+        "negative_controls": true,
+        "physical_model": false,
+        "same_peak_two_visits": false,
+        "spectral_consistency": false,
+        "sweep_family_4sigma": false
+      },
+      "informative_visits": 5,
+      "loo_z": {
+        "jw02334-o002": -2.001071508620098,
+        "jw06543-o001": -0.3761360310247217,
+        "jw06543-o002": -1.9106868312321268,
+        "jw07073-o021": 0.2536130358784555,
+        "jw07073-o022": -2.65721517634597
+      },
+      "mock_z": 2.1271114713682326,
+      "odd_even_z": -0.48194218284890866,
+      "one_sided_p": 0.8892228817309307,
+      "sweep_family_p": 1.0,
+      "target_family_p": 1.0,
+      "upper95_ppm": 26.2963621031598,
+      "visit_amplitude_and_sigma_ppm": {
+        "jw02334-o002": [
+          13.611428185503357,
+          32.045865799489185
+        ],
+        "jw06543-o001": [
+          -142.48068556479924,
+          44.3328070496812
+        ],
+        "jw06543-o002": [
+          73.54816921862172,
+          53.634622870089714
+        ],
+        "jw07073-o021": [
+          -122.47532035574483,
+          34.343580094565525
+        ],
+        "jw07073-o022": [
+          53.97494820807101,
+          28.460644198247348
+        ]
+      },
+      "visit_z": {
+        "jw02334-o002": 0.4247483363585802,
+        "jw06543-o001": -3.2138882025929334,
+        "jw06543-o002": 1.3712815581227318,
+        "jw07073-o021": -3.5661780169250648,
+        "jw07073-o022": 1.8964766866167726
+      },
+      "visits_above_2": 0,
+      "z_H0": -1.3496043842341146,
+      "z_H1": -1.1331030548059433,
+      "z_alternate_baseline": -0.11087924186429206,
+      "z_uniform_ld": -0.499905564574316
+    },
+    "O3.long": {
+      "amplitude_ppm": 5.549920921547822,
+      "common_peak_repeats": false,
+      "competing_templates": [
+        "H2O.long",
+        "CO2.long",
+        "CO.long",
+        "SO2.long",
+        "NH3.long",
+        "H2S.long",
+        "CH4.long",
+        "C2H6.long",
+        "PH3.long",
+        "DMS.long",
+        "CH3Cl.long",
+        "N2O.long",
+        "CS2.long",
+        "CH4.3.3",
+        "CO2.4.3"
+      ],
+      "conditional_information_fraction": 4.811348145307988e-15,
+      "conditional_molecule_z": null,
+      "consistency_chi2": 2.6108806958616277,
+      "consistency_dof": 4,
+      "consistency_p": 0.6248968709061191,
+      "error_ppm": 19.90532366492486,
+      "gates": {
+        "band_consistency": true,
+        "both_local_4sigma": false,
+        "leave_one_out": false,
+        "limb_and_baseline": false,
+        "negative_controls": true,
+        "physical_model": false,
+        "same_peak_two_visits": false,
+        "spectral_consistency": false,
+        "sweep_family_4sigma": false
+      },
+      "informative_visits": 5,
+      "loo_z": {
+        "jw02334-o001": 0.765250878550877,
+        "jw02334-o002": 0.4117442497608316,
+        "jw07073-o024": -0.13634531861721913,
+        "jw07073-o025": 0.21156673373063214,
+        "jw07073-o026": 0.6836842976123882
+      },
+      "mock_z": 0.9161608038249425,
+      "odd_even_z": 1.2040797469316658,
+      "one_sided_p": 0.413018600180051,
+      "sweep_family_p": 1.0,
+      "target_family_p": 0.9999694828875292,
+      "upper95_ppm": 38.29127217309414,
+      "visit_amplitude_and_sigma_ppm": {
+        "jw02334-o001": [
+          -32.82764313550352,
+          46.77329111855593
+        ],
+        "jw02334-o002": [
+          -161.99145396947614,
+          183.32399128498773
+        ],
+        "jw07073-o024": [
+          45.38734926956825,
+          47.38585036218558
+        ],
+        "jw07073-o025": [
+          35.63038493783771,
+          50.50573920978945
+        ],
+        "jw07073-o026": [
+          -0.29094546607223887,
+          28.872205005099154
+        ]
+      },
+      "visit_z": {
+        "jw02334-o001": -0.7018459114261496,
+        "jw02334-o002": -0.883634775972399,
+        "jw07073-o024": 0.9578249397796572,
+        "jw07073-o025": 0.7054720017033533,
+        "jw07073-o026": -0.010077008874828047
+      },
+      "visits_above_2": 0,
+      "z_H0": -0.9611723489702139,
+      "z_H1": 0.27881590950100094,
+      "z_alternate_baseline": -1.027572691342801,
+      "z_uniform_ld": 0.21630479185708026
+    },
+    "O3.short": {
+      "amplitude_ppm": 42.03037091824731,
+      "common_peak_repeats": false,
+      "competing_templates": [
+        "H2O.short",
+        "CO2.short",
+        "CO.short",
+        "SO2.short",
+        "NH3.short",
+        "H2S.short",
+        "CH4.short",
+        "PH3.short",
+        "CH3Cl.short",
+        "N2O.short",
+        "CS2.short"
+      ],
+      "conditional_information_fraction": 0.0008669578411708765,
+      "conditional_molecule_z": -1.6328630431569664,
+      "consistency_chi2": 14.598052648098728,
+      "consistency_dof": 4,
+      "consistency_p": 0.005611775469820828,
+      "error_ppm": 20.930938056812153,
+      "gates": {
+        "band_consistency": false,
+        "both_local_4sigma": false,
+        "leave_one_out": false,
+        "limb_and_baseline": false,
+        "negative_controls": true,
+        "physical_model": false,
+        "same_peak_two_visits": false,
+        "spectral_consistency": false,
+        "sweep_family_4sigma": false
+      },
+      "informative_visits": 5,
+      "loo_z": {
+        "jw02334-o002": 1.5337262118651098,
+        "jw06543-o001": -0.4392779935606805,
+        "jw06543-o002": 2.86236289940947,
+        "jw07073-o021": -0.40716940159747594,
+        "jw07073-o022": 1.7703360340150835
+      },
+      "mock_z": 0.15166198415825707,
+      "odd_even_z": 1.1599412291463587,
+      "one_sided_p": 0.01763889100813281,
+      "sweep_family_p": 0.9084791797000168,
+      "target_family_p": 0.2685048140744923,
+      "upper95_ppm": 76.458708104747,
+      "visit_amplitude_and_sigma_ppm": {
+        "jw02334-o002": [
+          26.191917094327067,
+          28.611287112316113
+        ],
+        "jw06543-o001": [
+          -211.1675831704263,
+          111.9981950606301
+        ],
+        "jw06543-o002": [
+          -74.78555946370442,
+          85.58812219657901
+        ],
+        "jw07073-o021": [
+          177.2188705249343,
+          49.98910751637482
+        ],
+        "jw07073-o022": [
+          45.13770734863613,
+          47.42779040273988
+        ]
+      },
+      "visit_z": {
+        "jw02334-o002": 0.9154400146875044,
+        "jw06543-o001": -1.8854552348465166,
+        "jw06543-o002": -0.8737843236230463,
+        "jw07073-o021": 3.5451497202042077,
+        "jw07073-o022": 0.9517143211889656
+      },
+      "visits_above_2": 1,
+      "z_H0": 2.46870337466738,
+      "z_H1": 2.0080500359881466,
+      "z_alternate_baseline": 1.1560504198681456,
+      "z_uniform_ld": 1.8602731286945848
+    },
+    "PH3.long": {
+      "amplitude_ppm": 10.553797265334802,
+      "common_peak_repeats": false,
+      "competing_templates": [
+        "H2O.long",
+        "CO2.long",
+        "CO.long",
+        "SO2.long",
+        "NH3.long",
+        "H2S.long",
+        "CH4.long",
+        "C2H6.long",
+        "O3.long",
+        "DMS.long",
+        "CH3Cl.long",
+        "N2O.long",
+        "CS2.long",
+        "CH4.3.3",
+        "CO2.4.3"
+      ],
+      "conditional_information_fraction": 0.0,
+      "conditional_molecule_z": null,
+      "consistency_chi2": 6.487436108599347,
+      "consistency_dof": 4,
+      "consistency_p": 0.16558373346754082,
+      "error_ppm": 11.735574025541398,
+      "gates": {
+        "band_consistency": true,
+        "both_local_4sigma": false,
+        "leave_one_out": false,
+        "limb_and_baseline": false,
+        "negative_controls": true,
+        "physical_model": false,
+        "same_peak_two_visits": false,
+        "spectral_consistency": false,
+        "sweep_family_4sigma": false
+      },
+      "informative_visits": 5,
+      "loo_z": {
+        "jw02334-o001": 1.0447387163675548,
+        "jw02334-o002": 0.9795097206101051,
+        "jw07073-o024": 1.694876622514058,
+        "jw07073-o025": 0.5437879720867079,
+        "jw07073-o026": 0.415221206680787
+      },
+      "mock_z": -0.6749121818182706,
+      "odd_even_z": -0.9473420193502966,
+      "one_sided_p": 0.16442620199276745,
+      "sweep_family_p": 1.0,
+      "target_family_p": 0.9625707615545417,
+      "upper95_ppm": 29.87090019045946,
+      "visit_amplitude_and_sigma_ppm": {
+        "jw02334-o001": [
+          11.812971284950233,
+          25.868623722322596
+        ],
+        "jw02334-o002": [
+          -39.701523152156156,
+          44.929787998058345
+        ],
+        "jw07073-o024": [
+          -31.280942009708355,
+          24.88938790228255
+        ],
+        "jw07073-o025": [
+          28.71075753817848,
+          23.123398954504832
+        ],
+        "jw07073-o026": [
+          42.22529554122732,
+          23.657794959509204
+        ]
+      },
+      "visit_z": {
+        "jw02334-o001": 0.4566524841735807,
+        "jw02334-o002": -0.883634775972499,
+        "jw07073-o024": -1.256798364528669,
+        "jw07073-o025": 1.2416322355838234,
+        "jw07073-o026": 1.784836482584145
+      },
+      "visits_above_2": 0,
+      "z_H0": -0.18967639699226937,
+      "z_H1": 0.8992996203138792,
+      "z_alternate_baseline": 1.6182629593607754,
+      "z_uniform_ld": 1.2251800328226186
+    },
+    "PH3.short": {
+      "amplitude_ppm": -128.42687759172068,
+      "common_peak_repeats": false,
+      "competing_templates": [
+        "H2O.short",
+        "CO2.short",
+        "CO.short",
+        "SO2.short",
+        "NH3.short",
+        "H2S.short",
+        "CH4.short",
+        "O3.short",
+        "CH3Cl.short",
+        "N2O.short",
+        "CS2.short"
+      ],
+      "conditional_information_fraction": 0.0,
+      "conditional_molecule_z": null,
+      "consistency_chi2": 40.602242843684415,
+      "consistency_dof": 4,
+      "consistency_p": 3.2489083329202105e-08,
+      "error_ppm": 30.491774003145554,
+      "gates": {
+        "band_consistency": false,
+        "both_local_4sigma": false,
+        "leave_one_out": false,
+        "limb_and_baseline": false,
+        "negative_controls": true,
+        "physical_model": false,
+        "same_peak_two_visits": false,
+        "spectral_consistency": false,
+        "sweep_family_4sigma": false
+      },
+      "informative_visits": 5,
+      "loo_z": {
+        "jw02334-o002": -7.220219656655289,
+        "jw06543-o001": -3.5573781773973425,
+        "jw06543-o002": -2.470689392425731,
+        "jw07073-o021": -3.7350422449191485,
+        "jw07073-o022": -1.7884193089379734
+      },
+      "mock_z": 0.1999366733889956,
+      "odd_even_z": 1.2741382911547132,
+      "one_sided_p": 1.0,
+      "sweep_family_p": 1.0,
+      "target_family_p": 1.0,
+      "upper95_ppm": 50.15451643616998,
+      "visit_amplitude_and_sigma_ppm": {
+        "jw02334-o002": [
+          -7.565668380750657,
+          42.2164530281807
+        ],
+        "jw06543-o001": [
+          11.793580848580838,
+          121.2915463237255
+        ],
+        "jw06543-o002": [
+          -688.9069725333613,
+          135.51113852331918
+        ],
+        "jw07073-o021": [
+          -69.4649044289784,
+          79.70703740383063
+        ],
+        "jw07073-o022": [
+          -367.54275094269775,
+          65.2836438924236
+        ]
+      },
+      "visit_z": {
+        "jw02334-o002": -0.17921136992964223,
+        "jw06543-o001": 0.09723332916462232,
+        "jw06543-o002": -5.083766397658981,
+        "jw07073-o021": -0.8715027768130296,
+        "jw07073-o022": -5.629936214166384
+      },
+      "visits_above_2": 0,
+      "z_H0": -0.5769565700447306,
+      "z_H1": -4.211853255191779,
+      "z_alternate_baseline": -1.9888741674453514,
+      "z_uniform_ld": -4.463268263419168
+    },
+    "SO2.long": {
+      "amplitude_ppm": 17.873189460681598,
+      "common_peak_repeats": false,
+      "competing_templates": [
+        "H2O.long",
+        "CO2.long",
+        "CO.long",
+        "NH3.long",
+        "H2S.long",
+        "CH4.long",
+        "C2H6.long",
+        "PH3.long",
+        "O3.long",
+        "DMS.long",
+        "CH3Cl.long",
+        "N2O.long",
+        "CS2.long",
+        "CH4.3.3",
+        "CO2.4.3"
+      ],
+      "conditional_information_fraction": 2.0099015980122025e-15,
+      "conditional_molecule_z": null,
+      "consistency_chi2": 0.38186605974426113,
+      "consistency_dof": 3,
+      "consistency_p": 0.9439625342555076,
+      "error_ppm": 17.577480951459588,
+      "gates": {
+        "band_consistency": true,
+        "both_local_4sigma": false,
+        "leave_one_out": false,
+        "limb_and_baseline": false,
+        "negative_controls": true,
+        "physical_model": false,
+        "same_peak_two_visits": false,
+        "spectral_consistency": false,
+        "sweep_family_4sigma": false
+      },
+      "informative_visits": 4,
+      "loo_z": {
+        "jw02334-o001": 0.7130195246092044,
+        "jw07073-o024": 0.9130219644657868,
+        "jw07073-o025": 1.0245308273327982,
+        "jw07073-o026": 0.7266059513723545
+      },
+      "mock_z": -1.695416241025412,
+      "odd_even_z": 0.625234370041568,
+      "one_sided_p": 0.14167569464577262,
+      "sweep_family_p": 1.0,
+      "target_family_p": 0.9275218578818072,
+      "upper95_ppm": 46.78557931361371,
+      "visit_amplitude_and_sigma_ppm": {
+        "jw02334-o001": [
+          40.293216069910606,
+          48.22049637287353
+        ],
+        "jw07073-o024": [
+          17.683179383854625,
+          39.03343008615256
+        ],
+        "jw07073-o025": [
+          4.7664420296192365,
+          32.78728041912838
+        ],
+        "jw07073-o026": [
+          20.065771492878124,
+          28.630488937638788
+        ]
+      },
+      "visit_z": {
+        "jw02334-o001": 0.8356035109704425,
+        "jw07073-o024": 0.4530265299469,
+        "jw07073-o025": 0.14537472973325516,
+        "jw07073-o026": 0.7008532594949456
+      },
+      "visits_above_2": 0,
+      "z_H0": 1.6892466155579628,
+      "z_H1": 1.0168231449112994,
+      "z_alternate_baseline": 2.739513155293179,
+      "z_uniform_ld": 0.8770096569702472
+    },
+    "SO2.short": {
+      "amplitude_ppm": 58.44513004762215,
+      "common_peak_repeats": true,
+      "competing_templates": [
+        "H2O.short",
+        "CO2.short",
+        "CO.short",
+        "NH3.short",
+        "H2S.short",
+        "CH4.short",
+        "PH3.short",
+        "O3.short",
+        "CH3Cl.short",
+        "N2O.short",
+        "CS2.short"
+      ],
+      "conditional_information_fraction": 6.701370291427568e-14,
+      "conditional_molecule_z": null,
+      "consistency_chi2": 47.718984767640535,
+      "consistency_dof": 4,
+      "consistency_p": 1.0800562466448168e-09,
+      "error_ppm": 15.371200999359166,
+      "gates": {
+        "band_consistency": false,
+        "both_local_4sigma": false,
+        "leave_one_out": false,
+        "limb_and_baseline": false,
+        "negative_controls": true,
+        "physical_model": false,
+        "same_peak_two_visits": true,
+        "spectral_consistency": false,
+        "sweep_family_4sigma": false
+      },
+      "informative_visits": 5,
+      "loo_z": {
+        "jw02334-o002": 5.959188248847379,
+        "jw06543-o001": 1.9371264969173203,
+        "jw06543-o002": 3.3823733785042607,
+        "jw07073-o021": 2.032770729514258,
+        "jw07073-o022": 2.41880269032864
+      },
+      "mock_z": 0.07375555190319337,
+      "odd_even_z": 0.1829492171463469,
+      "one_sided_p": 4.577566870622702e-05,
+      "sweep_family_p": 0.0034484337092024354,
+      "target_family_p": 0.0007476692555350413,
+      "upper95_ppm": 83.72851149622207,
+      "visit_amplitude_and_sigma_ppm": {
+        "jw02334-o002": [
+          12.928530002089392,
+          17.77664233781578
+        ],
+        "jw06543-o001": [
+          743.3871614057686,
+          144.21873819457792
+        ],
+        "jw06543-o002": [
+          -56.86989850274055,
+          101.56459145216866
+        ],
+        "jw07073-o021": [
+          158.43056253500552,
+          45.07352280501798
+        ],
+        "jw07073-o022": [
+          228.10747188047534,
+          48.18667374130677
+        ]
+      },
+      "visit_z": {
+        "jw02334-o002": 0.7272762626599553,
+        "jw06543-o001": 5.154580956066895,
+        "jw06543-o002": -0.5599382391994668,
+        "jw07073-o021": 3.5149363234898434,
+        "jw07073-o022": 4.733828964935095
+      },
+      "visits_above_2": 3,
+      "z_H0": 3.4713997142707615,
+      "z_H1": 3.802248767032502,
+      "z_alternate_baseline": 1.663292008074016,
+      "z_uniform_ld": 3.94157186449751
+    }
+  },
+  "blocks": [
+    {
+      "blank_trials": 65536,
+      "block_cells": 8,
+      "block_minutes": 7.708674073219299,
+      "complete_oot_cells": 171,
+      "source_starts": 157,
+      "train": 2048
+    },
+    {
+      "blank_trials": 65536,
+      "block_cells": 8,
+      "block_minutes": 7.872996926307678,
+      "complete_oot_cells": 169,
+      "source_starts": 155,
+      "train": 2048
+    },
+    {
+      "blank_trials": 65536,
+      "block_cells": 9,
+      "block_minutes": 8.243190050125122,
+      "complete_oot_cells": 195,
+      "source_starts": 179,
+      "train": 2048
+    },
+    {
+      "blank_trials": 65536,
+      "block_cells": 9,
+      "block_minutes": 8.24311763048172,
+      "complete_oot_cells": 196,
+      "source_starts": 180,
+      "train": 2048
+    },
+    {
+      "blank_trials": 65536,
+      "block_cells": 7,
+      "block_minutes": 7.692626416683197,
+      "complete_oot_cells": 125,
+      "source_starts": 113,
+      "train": 2048
+    },
+    {
+      "blank_trials": 65536,
+      "block_cells": 7,
+      "block_minutes": 7.692757844924927,
+      "complete_oot_cells": 125,
+      "source_starts": 113,
+      "train": 2048
+    },
+    {
+      "blank_trials": 65536,
+      "block_cells": 8,
+      "block_minutes": 8.20228099822998,
+      "complete_oot_cells": 150,
+      "source_starts": 136,
+      "train": 2048
+    },
+    {
+      "blank_trials": 65536,
+      "block_cells": 8,
+      "block_minutes": 8.20077359676361,
+      "complete_oot_cells": 150,
+      "source_starts": 136,
+      "train": 2048
+    },
+    {
+      "blank_trials": 65536,
+      "block_cells": 8,
+      "block_minutes": 8.202248811721802,
+      "complete_oot_cells": 150,
+      "source_starts": 136,
+      "train": 2048
+    }
+  ],
+  "consistency": {
+    "chi2": 452.34273304309875,
+    "dof": 66,
+    "p": 5.79087287683637e-59,
+    "spectrum": [
+      {
+        "relative_ppm": -212.29669521969782,
+        "sigma_ppm": 52.412275666611805,
+        "visits": 4,
+        "wave": 0.7
+      },
+      {
+        "relative_ppm": 2.750438335270979,
+        "sigma_ppm": 22.251879674581083,
+        "visits": 4,
+        "wave": 0.9
+      },
+      {
+        "relative_ppm": -2.423175041558932,
+        "sigma_ppm": 18.757499043571297,
+        "visits": 4,
+        "wave": 1.1
+      },
+      {
+        "relative_ppm": -53.14350248101704,
+        "sigma_ppm": 18.659036000286054,
+        "visits": 4,
+        "wave": 1.3
+      },
+      {
+        "relative_ppm": -14.683190159428145,
+        "sigma_ppm": 21.318439391448123,
+        "visits": 4,
+        "wave": 1.5
+      },
+      {
+        "relative_ppm": -23.334088486199462,
+        "sigma_ppm": 19.646033473221625,
+        "visits": 5,
+        "wave": 1.7
+      },
+      {
+        "relative_ppm": 18.995050881816493,
+        "sigma_ppm": 17.89175849240459,
+        "visits": 5,
+        "wave": 1.9
+      },
+      {
+        "relative_ppm": -10.777465644427997,
+        "sigma_ppm": 18.754882677916978,
+        "visits": 5,
+        "wave": 2.1
+      },
+      {
+        "relative_ppm": 33.038059341469584,
+        "sigma_ppm": 16.100185083245965,
+        "visits": 5,
+        "wave": 2.3
+      },
+      {
+        "relative_ppm": 72.56223374822898,
+        "sigma_ppm": 17.413970728414398,
+        "visits": 5,
+        "wave": 2.5
+      },
+      {
+        "relative_ppm": 29.483127011808723,
+        "sigma_ppm": 17.571619329557247,
+        "visits": 5,
+        "wave": 2.7
+      },
+      {
+        "relative_ppm": 21.74822339682692,
+        "sigma_ppm": 13.103106169163341,
+        "visits": 5,
+        "wave": 2.9
+      },
+      {
+        "relative_ppm": 11.723836149303187,
+        "sigma_ppm": 15.727399560253998,
+        "visits": 4,
+        "wave": 3.1
+      },
+      {
+        "relative_ppm": 26.953851596746055,
+        "sigma_ppm": 15.912701232719416,
+        "visits": 4,
+        "wave": 3.3
+      },
+      {
+        "relative_ppm": 1.4135459520486453,
+        "sigma_ppm": 15.640613943896314,
+        "visits": 4,
+        "wave": 3.5
+      },
+      {
+        "relative_ppm": 10.58759116000093,
+        "sigma_ppm": 16.242411330158212,
+        "visits": 4,
+        "wave": 3.7
+      },
+      {
+        "relative_ppm": 22.14808986851196,
+        "sigma_ppm": 16.057957309106325,
+        "visits": 4,
+        "wave": 3.9
+      },
+      {
+        "relative_ppm": 28.292535041599706,
+        "sigma_ppm": 16.87658258648216,
+        "visits": 4,
+        "wave": 4.1
+      },
+      {
+        "relative_ppm": -0.5501402454042004,
+        "sigma_ppm": 17.40025935827787,
+        "visits": 4,
+        "wave": 4.3
+      },
+      {
+        "relative_ppm": 5.326912657578607,
+        "sigma_ppm": 20.66705017536003,
+        "visits": 4,
+        "wave": 4.5
+      },
+      {
+        "relative_ppm": 32.18802619363475,
+        "sigma_ppm": 20.54556096079928,
+        "visits": 4,
+        "wave": 4.7
+      },
+      {
+        "relative_ppm": -9.881823176450471,
+        "sigma_ppm": 20.3947379179081,
+        "visits": 4,
+        "wave": 4.9
+      },
+      {
+        "relative_ppm": 9.878559119338469,
+        "sigma_ppm": 23.021471050173854,
+        "visits": 4,
+        "wave": 5.1
+      }
+    ]
+  },
+  "controls": {
+    "odd_even": {
+      "absolute_chi2": 148.19126161511232,
+      "absolute_empirical_p": 0.0008697377054183134,
+      "chi2": 102.98732649130166,
+      "dof": 88,
+      "empirical_p": 0.07850527183117934
+    },
+    "oot_mock": {
+      "absolute_chi2": 62.81061341281206,
+      "absolute_empirical_p": 0.9962769122785602,
+      "chi2": 49.091200269501094,
+      "dof": 88,
+      "empirical_p": 0.9982300074766925
+    }
+  },
+  "highest_local": "SO2.short",
+  "highest_repeat_covered": "SO2.short",
+  "injections": [
+    {
+      "local_fraction": 0.0,
+      "local_hits": 0,
+      "median_recovered_ppm": 0.0964487541398989,
+      "ppm": 0.0,
+      "repeat_fraction": 0.0,
+      "repeat_wilson95": [
+        0.0,
+        5.8612574202025656e-05
+      ],
+      "template": "SO2.short",
+      "trials": 65536,
+      "two_visit_hits": 0
+    },
+    {
+      "local_fraction": 0.2026214599609375,
+      "local_hits": 13279,
+      "median_recovered_ppm": 50.10007809213927,
+      "ppm": 50.0,
+      "repeat_fraction": 0.1093902587890625,
+      "repeat_wilson95": [
+        0.10702342596665362,
+        0.1118028808963529
+      ],
+      "template": "SO2.short",
+      "trials": 65536,
+      "two_visit_hits": 7169
+    },
+    {
+      "local_fraction": 0.99591064453125,
+      "local_hits": 65268,
+      "median_recovered_ppm": 100.09749236145521,
+      "ppm": 100.0,
+      "repeat_fraction": 0.849609375,
+      "repeat_wilson95": [
+        0.8468521809084705,
+        0.8523255860806617
+      ],
+      "template": "SO2.short",
+      "trials": 65536,
+      "two_visit_hits": 55680
+    },
+    {
+      "local_fraction": 1.0,
+      "local_hits": 65536,
+      "median_recovered_ppm": 200.07418513708961,
+      "ppm": 200.0,
+      "repeat_fraction": 0.9999847412109375,
+      "repeat_wilson95": [
+        0.9999135651924128,
+        0.9999973064439737
+      ],
+      "template": "SO2.short",
+      "trials": 65536,
+      "two_visit_hits": 65535
+    },
+    {
+      "local_fraction": 0.0,
+      "local_hits": 0,
+      "median_recovered_ppm": 0.09085440943697357,
+      "ppm": 0.0,
+      "repeat_fraction": 0.0,
+      "repeat_wilson95": [
+        0.0,
+        5.8612574202025656e-05
+      ],
+      "template": "CH4.3.3",
+      "trials": 65536,
+      "two_visit_hits": 0
+    },
+    {
+      "local_fraction": 0.1815185546875,
+      "local_hits": 11896,
+      "median_recovered_ppm": 50.089871008036404,
+      "ppm": 50.0,
+      "repeat_fraction": 0.127716064453125,
+      "repeat_wilson95": [
+        0.12518246119200277,
+        0.13029330875384015
+      ],
+      "template": "CH4.3.3",
+      "trials": 65536,
+      "two_visit_hits": 8370
+    },
+    {
+      "local_fraction": 0.989959716796875,
+      "local_hits": 64878,
+      "median_recovered_ppm": 100.08216611421437,
+      "ppm": 100.0,
+      "repeat_fraction": 0.9199371337890625,
+      "repeat_wilson95": [
+        0.917834639962911,
+        0.9219904004223852
+      ],
+      "template": "CH4.3.3",
+      "trials": 65536,
+      "two_visit_hits": 60289
+    },
+    {
+      "local_fraction": 1.0,
+      "local_hits": 65536,
+      "median_recovered_ppm": 200.04611129510656,
+      "ppm": 200.0,
+      "repeat_fraction": 1.0,
+      "repeat_wilson95": [
+        0.999941387425798,
+        0.9999999999999999
+      ],
+      "template": "CH4.3.3",
+      "trials": 65536,
+      "two_visit_hits": 65536
+    },
+    {
+      "local_fraction": 0.0,
+      "local_hits": 0,
+      "median_recovered_ppm": -0.31313225529998784,
+      "ppm": 0.0,
+      "repeat_fraction": 0.0,
+      "repeat_wilson95": [
+        0.0,
+        5.8612574202025656e-05
+      ],
+      "template": "CO2.4.3",
+      "trials": 65536,
+      "two_visit_hits": 0
+    },
+    {
+      "local_fraction": 0.317291259765625,
+      "local_hits": 20794,
+      "median_recovered_ppm": 49.68168901171759,
+      "ppm": 50.0,
+      "repeat_fraction": 0.3012847900390625,
+      "repeat_wilson95": [
+        0.297783774237944,
+        0.30480910026015884
+      ],
+      "template": "CO2.4.3",
+      "trials": 65536,
+      "two_visit_hits": 19745
+    },
+    {
+      "local_fraction": 0.99957275390625,
+      "local_hits": 65508,
+      "median_recovered_ppm": 99.67048961717796,
+      "ppm": 100.0,
+      "repeat_fraction": 0.99920654296875,
+      "repeat_wilson95": [
+        0.9989597382665912,
+        0.9993948281098249
+      ],
+      "template": "CO2.4.3",
+      "trials": 65536,
+      "two_visit_hits": 65484
+    },
+    {
+      "local_fraction": 1.0,
+      "local_hits": 65536,
+      "median_recovered_ppm": 199.62959614031897,
+      "ppm": 200.0,
+      "repeat_fraction": 1.0,
+      "repeat_wilson95": [
+        0.999941387425798,
+        0.9999999999999999
+      ],
+      "template": "CO2.4.3",
+      "trials": 65536,
+      "two_visit_hits": 65536
+    },
+    {
+      "local_fraction": 0.0,
+      "local_hits": 0,
+      "median_recovered_ppm": -0.09528486994638682,
+      "ppm": 0.0,
+      "repeat_fraction": 0.0,
+      "repeat_wilson95": [
+        0.0,
+        5.8612574202025656e-05
+      ],
+      "template": "H2O.short",
+      "trials": 65536,
+      "two_visit_hits": 0
+    },
+    {
+      "local_fraction": 0.0393218994140625,
+      "local_hits": 2577,
+      "median_recovered_ppm": 49.90256346604244,
+      "ppm": 50.0,
+      "repeat_fraction": 0.0340576171875,
+      "repeat_wilson95": [
+        0.03269605561192666,
+        0.03547379892804627
+      ],
+      "template": "H2O.short",
+      "trials": 65536,
+      "two_visit_hits": 2232
+    },
+    {
+      "local_fraction": 0.7968292236328125,
+      "local_hits": 52221,
+      "median_recovered_ppm": 99.89622212046348,
+      "ppm": 100.0,
+      "repeat_fraction": 0.756744384765625,
+      "repeat_wilson95": [
+        0.7534445585234797,
+        0.7600141141091643
+      ],
+      "template": "H2O.short",
+      "trials": 65536,
+      "two_visit_hits": 49594
+    },
+    {
+      "local_fraction": 1.0,
+      "local_hits": 65536,
+      "median_recovered_ppm": 199.87053881823766,
+      "ppm": 200.0,
+      "repeat_fraction": 1.0,
+      "repeat_wilson95": [
+        0.999941387425798,
+        0.9999999999999999
+      ],
+      "template": "H2O.short",
+      "trials": 65536,
+      "two_visit_hits": 65536
+    }
+  ],
+  "leave_one_out_stellar": {
+    "jw02334-o001": {
+      "H1_bic": 556.4324948746788,
+      "H1_chi2": 416.59585017265647,
+      "temperatures_K": [
+        2799.9903814679283,
+        3797.0134396869694
+      ]
+    },
+    "jw02334-o002": {
+      "H1_bic": 560.7886875664018,
+      "H1_chi2": 419.2938936308989,
+      "temperatures_K": [
+        2800.009805144952,
+        3829.150133452503
+      ]
+    },
+    "jw06543-o001": {
+      "H1_bic": 443.0971822948961,
+      "H1_chi2": 303.26053759287373,
+      "temperatures_K": [
+        2697.32602401255,
+        3335.9403594408554
+      ]
+    },
+    "jw06543-o002": {
+      "H1_bic": 469.38824969469755,
+      "H1_chi2": 329.5516049926752,
+      "temperatures_K": [
+        2792.9878809432057,
+        3671.139372784769
+      ]
+    },
+    "jw07073-o021": {
+      "H1_bic": 522.8776551122658,
+      "H1_chi2": 383.0410104102434,
+      "temperatures_K": [
+        2800.0241696785947,
+        3945.8802576034136
+      ]
+    },
+    "jw07073-o022": {
+      "H1_bic": 458.1275436011598,
+      "H1_chi2": 318.29089889913746,
+      "temperatures_K": [
+        2832.3293658024268,
+        4499.873666512675
+      ]
+    },
+    "jw07073-o024": {
+      "H1_bic": 554.6863861841678,
+      "H1_chi2": 410.3388819756285,
+      "temperatures_K": [
+        2838.1813027465378,
+        4499.186290097172
+      ]
+    },
+    "jw07073-o025": {
+      "H1_bic": 554.7942561457068,
+      "H1_chi2": 410.44675193716756,
+      "temperatures_K": [
+        2799.8719475932567,
+        3763.4052169401484
+      ]
+    },
+    "jw07073-o026": {
+      "H1_bic": 558.5280565819314,
+      "H1_chi2": 414.1805523733922,
+      "temperatures_K": [
+        2799.9650810931876,
+        3793.1736788637495
+      ]
+    }
+  },
+  "models": {
+    "H0": {
+      "bic": 612.2240921920421,
+      "chi2": 542.7031573685975,
+      "dof": 88,
+      "fit": [
+        5558.797522634001,
+        5558.797522634001,
+        5558.797522634001,
+        5558.797522634001,
+        5558.797522634001,
+        5504.103760992786,
+        5504.103760992786,
+        5504.103760992786,
+        5504.103760992786,
+        5504.103760992786,
+        5504.103760992786,
+        5504.103760992786,
+        5552.129733180994,
+        5552.129733180994,
+        5552.129733180994,
+        5549.6660256844125,
+        5549.6660256844125,
+        5549.6660256844125,
+        5549.6660256844125,
+        5354.852907133518,
+        5580.464191605408,
+        5354.852907133518,
+        5580.464191605408,
+        5580.464191605408,
+        5580.464191605408,
+        5580.464191605408,
+        5580.464191605408,
+        5580.464191605408,
+        5580.464191605408,
+        5580.464191605408,
+        5580.464191605408,
+        5062.594403780068,
+        5505.466048661498,
+        5062.594403780068,
+        5505.466048661498,
+        5505.466048661498,
+        5505.466048661498,
+        5505.466048661498,
+        5505.466048661498,
+        5505.466048661498,
+        5505.466048661498,
+        5505.466048661498,
+        5505.466048661498,
+        5153.002416908682,
+        5561.911442179651,
+        5153.002416908682,
+        5561.911442179651,
+        5561.911442179651,
+        5561.911442179651,
+        5561.911442179651,
+        5561.911442179651,
+        5561.911442179651,
+        5561.911442179651,
+        5561.911442179651,
+        5561.911442179651,
+        4878.4457175616735,
+        5526.9494057035645,
+        4878.4457175616735,
+        5526.9494057035645,
+        5526.9494057035645,
+        5526.9494057035645,
+        5526.9494057035645,
+        5526.9494057035645,
+        5526.9494057035645,
+        5526.9494057035645,
+        5526.9494057035645,
+        5526.9494057035645,
+        5521.208447089655,
+        5521.208447089655,
+        5521.208447089655,
+        5521.208447089655,
+        5521.208447089655,
+        5521.208447089655,
+        5521.208447089655,
+        5521.208447089655,
+        5521.208447089655,
+        5521.208447089655,
+        5521.208447089655,
+        5521.208447089655,
+        5584.996649969348,
+        5584.996649969348,
+        5584.996649969348,
+        5584.996649969348,
+        5584.996649969348,
+        5584.996649969348,
+        5584.996649969348,
+        5584.996649969348,
+        5584.996649969348,
+        5584.996649969348,
+        5584.996649969348,
+        5584.996649969348,
+        5567.393426513196,
+        5567.393426513196,
+        5567.393426513196,
+        5567.393426513196,
+        5567.393426513196,
+        5567.393426513196,
+        5567.393426513196,
+        5567.393426513196,
+        5567.393426513196,
+        5567.393426513196,
+        5567.393426513196,
+        5567.393426513196
+      ],
+      "gases": [],
+      "k": 15,
+      "mu": null,
+      "offsets": [
+        5558.797522634001,
+        5504.103760992786,
+        5552.129733180994,
+        5549.6660256844125,
+        5580.464191605408,
+        5354.852907133518,
+        5505.466048661498,
+        5062.594403780068,
+        5561.911442179651,
+        5153.002416908682,
+        5526.9494057035645,
+        4878.4457175616735,
+        5521.208447089655,
+        5584.996649969348,
+        5567.393426513196
+      ],
+      "opacity_mixture_fractions": {},
+      "optimizer": null,
+      "p_gof": 1.226945358258979e-66,
+      "parameters": [],
+      "relative_traces": []
+    },
+    "H1": {
+      "bic": 582.1420667257221,
+      "chi2": 419.92655213768484,
+      "dof": 68,
+      "fit": [
+        5577.536794012138,
+        5572.090473798178,
+        5559.186123886774,
+        5552.629337042118,
+        5547.840057765826,
+        5494.209361801095,
+        5497.010929127566,
+        5505.504886741023,
+        5513.600418249878,
+        5513.454009990033,
+        5511.052198952444,
+        5508.786755890687,
+        5508.556758153886,
+        5560.507095998465,
+        5558.890860473495,
+        5514.921412796603,
+        5545.062047082233,
+        5571.695594349859,
+        5538.364285087871,
+        5209.724983349472,
+        5703.8527227247705,
+        5392.523292283953,
+        5584.124491990698,
+        5556.213621746489,
+        5600.154509717611,
+        5537.835007486071,
+        5611.419531930124,
+        5569.567959707343,
+        5554.42669250371,
+        5613.294985947916,
+        5636.301918410781,
+        4859.88735508094,
+        5640.853171438391,
+        5237.035835281485,
+        5528.768866713164,
+        5502.199975230614,
+        5549.171984112404,
+        5482.101102112161,
+        5562.990080531833,
+        5522.968597255036,
+        5514.989793834724,
+        5577.401260059681,
+        5605.016644499429,
+        4679.364231726375,
+        5612.667842512243,
+        5316.016151838187,
+        5566.447953218,
+        5554.343381666677,
+        5588.337585732198,
+        5538.724646066973,
+        5602.180467392421,
+        5583.705976256954,
+        5596.167235859505,
+        5639.895267596893,
+        5666.319655538032,
+        4878.4457175616735,
+        5526.9494057035645,
+        4878.4457175616735,
+        5526.9494057035645,
+        5526.9494057035645,
+        5526.9494057035645,
+        5526.9494057035645,
+        5526.9494057035645,
+        5526.9494057035645,
+        5526.9494057035645,
+        5526.9494057035645,
+        5526.9494057035645,
+        5506.3737167062445,
+        5511.265722977664,
+        5517.939552688352,
+        5524.437524842548,
+        5529.195082954028,
+        5532.005262209213,
+        5531.94545331007,
+        5531.953203826073,
+        5531.821142276144,
+        5532.463687515412,
+        5532.208426243282,
+        5531.798081390261,
+        5602.637569132331,
+        5598.241277843697,
+        5587.818250578221,
+        5582.518689135028,
+        5578.646212473601,
+        5574.4514865932815,
+        5576.717720316051,
+        5583.585947773974,
+        5590.128266651107,
+        5590.009980748376,
+        5588.06934347907,
+        5586.238595734216,
+        5560.720820786321,
+        5562.818066759012,
+        5564.321511626997,
+        5567.245435645423,
+        5569.3816814133215,
+        5570.0560507874925,
+        5570.709078384558,
+        5572.817530935512,
+        5574.72520358202,
+        5575.1377154898655,
+        5574.366553901542,
+        5573.520532466562
+      ],
+      "gases": [],
+      "k": 35,
+      "mu": null,
+      "offsets": [
+        5498.306219937856,
+        5449.861561327598,
+        5434.786442190933,
+        5360.813843727396,
+        5290.213803286677,
+        4978.88437284586,
+        5232.707267341615,
+        4828.889931184709,
+        5387.858819675599,
+        5091.207129001544,
+        5526.9494057035645,
+        4878.4457175616735,
+        5553.416407074587,
+        5538.519434442342,
+        5573.833279701238
+      ],
+      "opacity_mixture_fractions": {},
+      "optimizer": {
+        "converged": true,
+        "evaluations": 43,
+        "status": 2
+      },
+      "p_gof": 3.8015537128494786e-52,
+      "parameters": [
+        2831.522110131188,
+        4499.555625289069,
+        0.056772475851413956,
+        0.35089871026344654,
+        0.30426037151082164,
+        0.35844851142490813,
+        0.3465611836068801,
+        3.203510642497577e-22,
+        1.503810083326342e-14,
+        0.04606935558179042,
+        0.01433315965686365,
+        1.6072694417167274e-16,
+        0.03281018714901543,
+        0.012276606814939408,
+        0.018238588685634105,
+        0.025431468660139275,
+        9.244598291723073e-18,
+        0.005010192512493591,
+        8.438435011833546e-22,
+        0.0034696563150663075
+      ],
+      "relative_traces": []
+    },
+    "H2": {
+      "bic": 589.1639800687126,
+      "chi2": 385.2359045866087,
+      "dof": 59,
+      "fit": [
+        5568.213829948028,
+        5567.189984500031,
+        5583.585118911254,
+        5542.518182453504,
+        5547.590640397375,
+        5494.568244237075,
+        5508.969407520081,
+        5493.228160348954,
+        5509.802632368114,
+        5525.3100724558935,
+        5505.969493677872,
+        5492.671489938146,
+        5490.011850788385,
+        5565.889320206073,
+        5547.572736530311,
+        5527.7054279726035,
+        5538.9587583396005,
+        5563.87489763207,
+        5523.165447151721,
+        5286.228316669988,
+        5684.958963068562,
+        5400.0275203261945,
+        5593.910069056844,
+        5550.832362529692,
+        5597.882293225986,
+        5538.965816415528,
+        5617.968832090212,
+        5565.318408792522,
+        5595.0583756925325,
+        5621.425681699907,
+        5634.842189545909,
+        4878.821515571834,
+        5635.6470389148835,
+        5212.705409984267,
+        5540.594660808063,
+        5496.082373361458,
+        5550.553502726241,
+        5480.71017327241,
+        5574.42826893812,
+        5519.451063500022,
+        5555.354849553241,
+        5590.904121794342,
+        5611.234416590102,
+        4642.201442481124,
+        5603.132952796711,
+        5300.14776150472,
+        5567.9890511125295,
+        5536.796511534418,
+        5581.914980228447,
+        5524.155056566097,
+        5607.134614384443,
+        5571.714428788953,
+        5628.717596626265,
+        5650.712962793368,
+        5672.819480611389,
+        4880.081900370974,
+        5515.994408355176,
+        4884.2405756370235,
+        5534.693830731966,
+        5518.170082269729,
+        5525.728271661885,
+        5522.369669136211,
+        5535.737335027599,
+        5522.358537581677,
+        5565.9720105743745,
+        5540.681247413189,
+        5534.727378275292,
+        5506.351348236551,
+        5512.274221788833,
+        5547.226938653593,
+        5514.969973133335,
+        5525.96283812113,
+        5543.682136821506,
+        5553.136811998362,
+        5523.081928827607,
+        5525.588871526386,
+        5540.769570867729,
+        5526.008293730688,
+        5516.998448516722,
+        5607.161237116083,
+        5601.841481742736,
+        5619.82770803022,
+        5572.334127964765,
+        5572.72337785005,
+        5583.40671476376,
+        5594.123333059012,
+        5566.916636640991,
+        5572.732682670165,
+        5586.821180188628,
+        5571.472176326256,
+        5562.283667095416,
+        5562.231952865804,
+        5563.819069974502,
+        5587.728972048265,
+        5549.907114556527,
+        5557.141898563245,
+        5570.398637716965,
+        5582.669296432431,
+        5560.713936594358,
+        5571.187656053917,
+        5586.503567887516,
+        5569.171082316364,
+        5557.768478754239
+      ],
+      "gases": [
+        "H2O",
+        "CO2",
+        "CO",
+        "SO2",
+        "NH3",
+        "H2S",
+        "CH4",
+        "C2H6"
+      ],
+      "k": 44,
+      "mu": 2.3,
+      "offsets": [
+        5452.6796246307695,
+        5389.390332741062,
+        5377.337662893811,
+        5280.280938273471,
+        5297.9863975316175,
+        5013.05495478925,
+        5214.9739698210105,
+        4792.032340890394,
+        5340.523089177112,
+        5037.53789788512,
+        5507.271028694114,
+        4875.517195975961,
+        5505.356741727461,
+        5488.739119698954,
+        5492.118090904091
+      ],
+      "opacity_mixture_fractions": {
+        "C2H6": 5.244123407805723e-10,
+        "CH4": 6.327351500926688e-06,
+        "CO": 8.708110198927441e-07,
+        "CO2": 2.407657444252603e-09,
+        "H2O": 5.798343627540412e-06,
+        "H2S": 8.144749252227366e-05,
+        "NH3": 7.88400212313038e-07,
+        "SO2": 1.8809742148117474e-06,
+        "gray_background": 0.9999028836948325
+      },
+      "optimizer": {
+        "converged": true,
+        "evaluations": 28,
+        "status": 2
+      },
+      "p_gof": 2.072830314413424e-49,
+      "parameters": [
+        2832.0894031505427,
+        4500.012493198242,
+        0.15294512140695157,
+        0.4038354102637607,
+        0.26399006401862674,
+        0.34643487905554066,
+        0.36847578847104995,
+        9.24568985183065e-05,
+        0.05662507216840004,
+        0.07716468834902135,
+        0.11182634026642956,
+        0.012846544417778528,
+        0.036535801458157796,
+        0.009568247685180258,
+        0.01673579914664241,
+        0.026282292170649556,
+        1.0116600401642025e-14,
+        0.010783280886016,
+        0.0015733311106234016,
+        0.011545875752312147,
+        -5.236653871478234,
+        -8.618363124276343,
+        -6.060033904585964,
+        -5.725574978777222,
+        -6.103211088315193,
+        -4.089080102403781,
+        -5.198735859552601,
+        -9.280284917664135
+      ],
+      "relative_traces": []
+    },
+    "H3": {
+      "bic": 610.9207648745643,
+      "chi2": 397.72323141600106,
+      "dof": 57,
+      "fit": [
+        5564.459612876868,
+        5560.8012234867165,
+        5583.838761702844,
+        5542.156983860285,
+        5538.737938314257,
+        5489.429086765875,
+        5510.747052124058,
+        5491.665279645785,
+        5512.177301652994,
+        5515.6888957114315,
+        5507.808802267488,
+        5498.29603153596,
+        5493.949122536347,
+        5562.504331736683,
+        5551.4286652058445,
+        5521.992627474375,
+        5547.711748721396,
+        5563.49482612573,
+        5522.426361826329,
+        5292.880886017791,
+        5708.117946696112,
+        5401.81696766245,
+        5587.223052640983,
+        5560.765051894888,
+        5603.0202215459685,
+        5541.443787608236,
+        5614.173146385762,
+        5569.698849281895,
+        5591.681066349631,
+        5632.992650764664,
+        5638.098763799448,
+        4874.17766051313,
+        5647.027048460135,
+        5224.818568589032,
+        5532.333809206215,
+        5506.811084208736,
+        5553.757968357056,
+        5484.99146548577,
+        5568.247236808279,
+        5524.934439844533,
+        5555.292694251831,
+        5602.2108797268365,
+        5613.295891861374,
+        4640.725601075492,
+        5617.723670159344,
+        5296.12361596056,
+        5561.062147731318,
+        5548.062086210638,
+        5585.937888486668,
+        5529.050615034632,
+        5601.7574639734075,
+        5577.097576993795,
+        5627.577834711865,
+        5661.127120412113,
+        5673.826762118798,
+        4878.083438533969,
+        5521.697077073588,
+        4879.492035560951,
+        5523.190662845504,
+        5525.039015027322,
+        5524.49517961896,
+        5523.527862053485,
+        5525.270012218374,
+        5523.414533286245,
+        5561.368180731364,
+        5545.626616383058,
+        5530.268587449204,
+        5506.422539510513,
+        5510.6797119529765,
+        5553.66023883103,
+        5522.019800223901,
+        5525.487818734702,
+        5542.760973052772,
+        5558.874210139229,
+        5525.10301450294,
+        5531.0266803841005,
+        5534.512672278897,
+        5531.10624431376,
+        5525.89481762984,
+        5603.894720076776,
+        5597.062095456517,
+        5623.220583392654,
+        5576.623710495787,
+        5569.601635448362,
+        5579.855783458238,
+        5597.423876478753,
+        5566.849422129566,
+        5576.480588357053,
+        5578.79306196181,
+        5574.794367166239,
+        5569.305416374078,
+        5560.125332630814,
+        5559.639778236675,
+        5591.554457614335,
+        5553.794752289852,
+        5553.042260007892,
+        5565.796427163104,
+        5584.572821506863,
+        5558.227019430268,
+        5571.552967910686,
+        5574.954902952628,
+        5569.325160701247,
+        5561.998404648473
+      ],
+      "gases": [
+        "H2O",
+        "CH4",
+        "CO2",
+        "PH3",
+        "O3",
+        "SO2"
+      ],
+      "k": 46,
+      "mu": 2.3,
+      "offsets": [
+        5446.380864501926,
+        5387.871325940583,
+        5370.181967610432,
+        5273.149883436043,
+        5291.229216147583,
+        4984.928237113922,
+        5226.997339417756,
+        4804.788859546653,
+        5350.413049325676,
+        5028.812995126892,
+        5520.229250798118,
+        4878.024209285481,
+        5512.95094464715,
+        5493.661943574287,
+        5496.067456032342
+      ],
+      "opacity_mixture_fractions": {
+        "CH4": 4.1993812125907504e-06,
+        "CO2": 1.1493460925448014e-10,
+        "H2O": 2.915610428235453e-06,
+        "O3": 5.706982800848403e-10,
+        "PH3": 1.177391745793455e-10,
+        "SO2": 2.517193699712534e-06,
+        "gray_background": 0.9999903670112873
+      },
+      "optimizer": {
+        "converged": true,
+        "evaluations": 21,
+        "status": 2
+      },
+      "p_gof": 1.4166491872124619e-52,
+      "parameters": [
+        2827.524420058416,
+        4499.990529834061,
+        0.1462547703214233,
+        0.4056972894157005,
+        0.27983724627012735,
+        0.35015628615837197,
+        0.36879545992547336,
+        1.2180500805642116e-17,
+        0.048686143458849133,
+        0.07149599002147311,
+        0.09881254364852285,
+        0.010223333348177986,
+        0.035480733296566085,
+        0.01006750371400902,
+        0.017455679272589175,
+        0.026420026496776265,
+        1.0458831181934144e-12,
+        0.008751596475787712,
+        1.1410581222355167e-10,
+        0.008755683706013968,
+        -5.535266321529831,
+        -5.376810515493758,
+        -9.939544992742087,
+        -9.929074829598168,
+        -9.243589252709691,
+        -5.599079180345437,
+        9.204278308642757e-09,
+        3.633824496809169e-08,
+        0.046370086836126055,
+        0.009874396270190303
+      ],
+      "relative_traces": [
+        "DMS",
+        "CH3Cl",
+        "N2O",
+        "CS2"
+      ]
+    }
+  },
+  "paired_b_reference": {},
+  "precision_from_2026_releases": {
+    "CH4.3.3": {
+      "earlier_contributing": 3,
+      "new_contributing": 1,
+      "precision_factor": 1.6671783700436438
+    },
+    "CO2.4.3": {
+      "earlier_contributing": 3,
+      "new_contributing": 1,
+      "precision_factor": 1.1741798090948852
+    },
+    "H2O.short": {
+      "earlier_contributing": 4,
+      "new_contributing": 1,
+      "precision_factor": 1.2133478595464742
+    }
+  },
+  "stellar_corrected_consistency": {
+    "chi2": 302.1699639112361,
+    "dof": 46,
+    "empirical_p": 1.5258556235409006e-05,
+    "p": 2.2106023501898238e-39
+  },
+  "target": "LHS 1140 b",
+  "visits": [
+    "jw02334-o001",
+    "jw02334-o002",
+    "jw06543-o001",
+    "jw06543-o002",
+    "jw07073-o021",
+    "jw07073-o022",
+    "jw07073-o024",
+    "jw07073-o025",
+    "jw07073-o026"
+  ]
+}
